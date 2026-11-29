@@ -1,6 +1,346 @@
 {
- "updated": "2026-11-28T19:59:29.005Z",
+ "updated": "2026-11-29T01:11:19.251Z",
  "deals": [
+  {
+   "id": "3474207",
+   "title": "Sony SEL11F18 – 11 mm F1,8 grand-angle APS-C",
+   "price": "419,98€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/0eHI2/3474207_1/re/300x300/qt/60/3474207_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/sony-sel11f18-11-mm-f18-grand-angle-aps-c-3474207",
+   "date": "2026-11-29T01:09:27.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474206",
+   "title": "Samsung MNA76MS1C 76 pouces 4K : une expérience télévisuelle immersive et connectée.",
+   "price": "89 990€",
+   "merchant": "Boulanger",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/LRory/3474206_1/re/300x300/qt/60/3474206_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/samsung-mna76ms1c-76-pouces-4k-une-experience-televisuelle-immersive-et-connectee-3474206",
+   "date": "2026-11-29T01:04:56.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474205",
+   "title": "Beyerdynamic DT 990 Pro X Black Edition (Casque ouvert)",
+   "price": "159€",
+   "merchant": "Univers Sons",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/VYUqp/3474205_1/re/300x300/qt/60/3474205_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/beyerdynamic-dt-990-pro-x-black-edition-casque-ouvert-3474205",
+   "date": "2026-11-29T01:04:10.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474204",
+   "title": "Sélection de Funko pop entre 2 et 4€",
+   "price": "2€",
+   "merchant": "Fnac",
+   "category": "Culture & Divertissement",
+   "image": "https://www.dealabs.com/assets/img/default-deal_ce491.svg",
+   "link": "https://www.dealabs.com/bons-plans/selection-de-funko-pop-entre-2-et-4eur-3474204",
+   "date": "2026-11-29T00:59:44.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474202",
+   "title": "Casque sans fil Sony WH-1000XM6 - Argent platine",
+   "price": "266,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/HvtVJ/3474202_1/re/300x300/qt/60/3474202_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/sony-wh-1000xm6-argent-platine-3474202",
+   "date": "2026-11-29T00:39:39.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474199",
+   "title": "Moving Out sur Nintendo Switch (Dématérialisé)",
+   "price": "2,49€",
+   "merchant": "Nintendo",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/VafiO/3474199_1/re/300x300/qt/60/3474199_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/moving-out-sur-nintendo-switch-dematerialise-3474199",
+   "date": "2026-11-29T00:28:52.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474198",
+   "title": "Casque réalité virtuelle Meta Quest 3S - 128 Go (Resident Evil 4 inclus)",
+   "price": "295,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/T0KPw/3474198_1/re/300x300/qt/60/3474198_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/meta-quest-3s-128-go-casque-vr-resident-evil-4-inclus-3474198",
+   "date": "2026-11-29T00:22:45.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474196",
+   "title": "Lot de 3 Clés USB Sandisk Ultra - 64 Go",
+   "price": "38,20€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/YBUUO/3474196_1/re/300x300/qt/60/3474196_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/sandisk-ultra-cle-usb-a-64-go-lecture-jusqua-130-mos-lot-de-3-3474196",
+   "date": "2026-11-29T00:15:11.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474195",
+   "title": "Alimentation PC modulaire MSI MAG A750GLS PCIE5 ATX 3.1, 80 PLUS Gold",
+   "price": "75,95€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/AaT0E/3474195_1/re/300x300/qt/60/3474195_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/msi-mag-a750gls-pcie5-alimentation-modulaire-atx-31-80-plus-gold-3474195",
+   "date": "2026-11-29T00:13:51.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474194",
+   "title": "Webcam Logitech C270 Streaming HD",
+   "price": "15,95€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/SCE7D/3474194_1/re/300x300/qt/60/3474194_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/logitech-c270-webcam-streaming-hd-3474194",
+   "date": "2026-11-29T00:14:30.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474193",
+   "title": "PC de bureau - Ryzen 5 5500, 16 Go Ram DDR4, 500 Go SSD, RTX 5060, Alim 500W",
+   "price": "869,99€",
+   "merchant": "JoyBuy",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/TLCqK/3474193_1/re/300x300/qt/60/3474193_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/pc-gamer-rtx-5060-ryzen-5-5500-16go-ddr4-3200mhz-500mo-ssd-nvme-alim-500w-6-ventilateurs-rgb-3474193",
+   "date": "2026-11-29T00:10:59.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474192",
+   "title": "Carte réseau TP-Link Carte WiFi PCIe 10 Gigabit RJ45, TX401",
+   "price": "65,54€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/VFqpC/3474192_1/re/300x300/qt/60/3474192_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/tp-link-carte-wifi-pcie-10-gigabit-rj45-tx401-3474192",
+   "date": "2026-11-29T00:13:20.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474191",
+   "title": "Carte Réseau BrosTrend 2,5G PCIe RJ45 LAN Adaptateur avec Extras Profil Bas (vendeur tiers)",
+   "price": "18,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/RF4wX/3474191_1/re/300x300/qt/60/3474191_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/brostrend-carte-reseau-25g-pcie-rj45-lan-adaptateur-avec-extras-profil-bas-3474191",
+   "date": "2026-11-29T00:12:22.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474188",
+   "title": "Kit mémoire Ram DDR5 Patriot Signature Premium 24 Go (2 x 12 Go) - 5600 MHz, CAS 46",
+   "price": "372,98€",
+   "merchant": "Topachat",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/95t03/3474188_1/re/300x300/qt/60/3474188_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/ddr5-patriot-signature-premium-24-go-2-x-12-go-5600-mhz-cas-46-3474188",
+   "date": "2026-11-28T23:59:58.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474187",
+   "title": "Maillot enfant Liverpool FC 25/26",
+   "price": "29,95€",
+   "merchant": "Zalando",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/OD5rd/3474187_1/re/300x300/qt/60/3474187_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/maillot-liverpool-fc-2526-enfant-3474187",
+   "date": "2026-11-28T23:58:23.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474185",
+   "title": "Mallette de rangement Yaheetech pour Vinyles 33 Tours, 50 Albums (couleur Argent à 40,79 €)",
+   "price": "40,84€",
+   "merchant": "Amazon",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Ou6R4/3474185_1/re/300x300/qt/60/3474185_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/mallette-de-rangement-noire-yaheetech-pour-vinyles-33-tours-pour-50-albums-noir-couleur-argent-a-4079-eur-3474185",
+   "date": "2026-11-28T23:56:53.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474184",
+   "title": "Jean homme Jack & Jones Glenn",
+   "price": "10,39€",
+   "merchant": "Amazon",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/l5ojq/3474184_1/re/300x300/qt/60/3474184_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/jeans-jack-jones-glenn-3474184",
+   "date": "2026-11-28T23:55:09.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474182",
+   "title": "Sèche Linge Beko D3H18D93W - 8 Kg",
+   "price": "339€",
+   "merchant": "E.Leclerc",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/prZJa/3474182_1/re/300x300/qt/60/3474182_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/seche-linge-8-kg-beko-d3h18d93w-3474182",
+   "date": "2026-11-28T23:49:44.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474181",
+   "title": "TV 55\" TCL 55C6K Pro - QLED Pro 4K UHD (vendeur tiers)",
+   "price": "499€",
+   "merchant": "Cdiscount",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/3oAmb/3474181_1/re/300x300/qt/60/3474181_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/tcl-55c6k-pro-tv-qled-pro-4k-uhd-55-139-cm-3474181",
+   "date": "2026-11-28T23:54:45.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474180",
+   "title": "30% de réduction sur les Bidons d'huile Total 5L - Leclerc logelbach Wintzenheim (68)",
+   "merchant": "E.Leclerc",
+   "category": "Auto-Moto",
+   "image": "https://static-pepper.dealabs.com/threads/raw/arKEX/3474180_1/re/300x300/qt/60/3474180_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/plusieurs-reductions-sur-produits-auto-3474180",
+   "date": "2026-11-28T23:49:12.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474179",
+   "title": "Smartphone 6.3\" Google Pixel 9a - 256 Go, Noir volcanique",
+   "price": "399€",
+   "merchant": "Cdiscount",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/2gbvg/3474179_1/re/300x300/qt/60/3474179_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/google-pixel-9a-256go-noir-volcanique-3474179",
+   "date": "2026-11-28T23:54:03.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474178",
+   "title": "Theme Park sur PC (Dématéialisé, steam)",
+   "price": "0,95€",
+   "merchant": "GOG",
+   "category": "Culture & Divertissement",
+   "image": "https://static-pepper.dealabs.com/threads/raw/zrZoA/3474178_1/re/300x300/qt/60/3474178_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/theme-park-3474178",
+   "date": "2026-11-28T23:50:41.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474177",
+   "title": "Carte mère Asus TUF Gaming B650-PLUS AM5",
+   "price": "105,89€",
+   "merchant": "Amazon.de",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/cQqCy/3474177_1/re/300x300/qt/60/3474177_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/asus-tuf-gaming-b650-plus-am5-3474177",
+   "date": "2026-11-28T23:46:38.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474174",
+   "title": "Lot de 2 chaufferettes chauffe main Aicpan - Rechargeable, 2 x 3000 mAh (vendeur tiers)",
+   "price": "11,99€",
+   "merchant": "Amazon",
+   "category": "Sports & Plein air",
+   "image": "https://static-pepper.dealabs.com/threads/raw/AwYxD/3474174_1/re/300x300/qt/60/3474174_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/lot-de-2-chaufferettes-chauffe-main-rechargeable-2-en-1-magnetique-2-x-3000-mah-3474174",
+   "date": "2026-11-28T23:39:09.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474173",
+   "title": "Valor Mortis sur Xbox Series X",
+   "price": "26,60€",
+   "merchant": "Amazon",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/5q4Pn/3474173_1/re/300x300/qt/60/3474173_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/valor-mortis-sur-xbox-series-x-3474173",
+   "date": "2026-11-28T23:36:37.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474171",
+   "title": "Coffret Terre d'Hermes : Eau de toilette 100ml + 15ml + gel",
+   "price": "76,57€",
+   "merchant": "Marionnaud",
+   "category": "Santé & Cosmétiques",
+   "image": "https://static-pepper.dealabs.com/threads/raw/vVDf1/3474171_1/re/300x300/qt/60/3474171_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/coffret-terre-dhermes-edt-100ml-15ml-gel-3474171",
+   "date": "2026-11-28T23:34:53.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474170",
+   "title": "Days Gone sur PC (Dématérialisé, Steam)",
+   "price": "10,53€",
+   "merchant": "ShopTo",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/FcUpK/3474170_1/re/300x300/qt/60/3474170_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/days-gone-3474170",
+   "date": "2026-11-28T23:37:59.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474167",
+   "title": "Chaussures Nike Shox NZ - Taille 40",
+   "price": "39€",
+   "merchant": "Foot Locker",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Mlbwf/3474167_1/re/300x300/qt/60/3474167_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/nike-shox-nz-taille-40-3474167",
+   "date": "2026-11-28T23:32:50.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474166",
+   "title": "SSD Interne M.2 NVMe Lexar Thor Pro - 1 To (vendeur tiers)",
+   "price": "149,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/UH50p/3474166_1/re/300x300/qt/60/3474166_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/ssd-interne-m2-nvme-1-to-lexar-thor-pro-pcie-gen-40-6-000-mos-compatible-ps5-pc-11999eur-apres-optimisation-3474166",
+   "date": "2026-11-28T23:31:42.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474157",
+   "title": "Vinyle Green Day : Saviors - Edition limitée Embossed Gatefold, 180gr",
+   "price": "25,19€",
+   "merchant": "E.Leclerc",
+   "category": "Culture & Divertissement",
+   "image": "https://static-pepper.dealabs.com/threads/raw/lfql3/3474157_1/re/300x300/qt/60/3474157_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/vinyle-green-day-saviors-version-gatefold-180-gr-3474157",
+   "date": "2026-11-28T23:32:15.000Z",
+   "fresh": true
+  },
+  {
+   "id": "3474081",
+   "title": "TV 65\" TCL 65P71K - QLED",
+   "temp": 111,
+   "price": "399,99€",
+   "merchant": "BUT",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/WYnrk/3474081_1/re/300x300/qt/60/3474081_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/tcl-65p71k-3474081",
+   "hotDate": "2026-11-29T00:48:47.000Z"
+  },
   {
    "id": "3474018",
    "title": "Batterie externe BELKIN Boostcharge Magnetique 10 000 mAh 7.5 watts Blanc (via 14€ d’ODR en ligne)",
@@ -319,26 +659,87 @@
    "fresh": true
   },
   {
+   "id": "3473959",
+   "title": "Doudoune Nike Sportswear All Day Play",
+   "temp": 132,
+   "price": "63,99€",
+   "merchant": "Nike",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/ghFwt/3473959_1/re/300x300/qt/60/3473959_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
+   "hotDate": "2026-11-28T23:46:14.000Z"
+  },
+  {
+   "id": "3473956",
+   "title": "Processeur Intel Core Ultra 9 285K",
+   "temp": 127,
+   "price": "362,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/s9okQ/3473956_1/re/300x300/qt/60/3473956_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/intel-core-ultra-9-285k-3473956",
+   "hotDate": "2026-11-28T23:51:36.000Z"
+  },
+  {
+   "id": "3473943",
+   "title": "[Unidays] Veste molleton Adidas Terrex zip intégral Multi Essentials du XS au 2XL",
+   "temp": 178,
+   "price": "17€",
+   "merchant": "Adidas",
+   "category": "Sports & Plein air",
+   "image": "https://static-pepper.dealabs.com/threads/raw/V6Xqw/3473943_1/re/300x300/qt/60/3473943_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/unidays-veste-molleton-adidas-terrex-zip-integral-multi-essentials-du-xs-au-2xl-3473943",
+   "hotDate": "2026-11-28T23:02:57.000Z"
+  },
+  {
+   "id": "3473927",
+   "title": "Jean Slim fit Jack & Jones Jjiglenn Jjoriginal SQ 270 Noos - Plusieurs tailles disponibles",
+   "temp": 146,
+   "price": "13,99€",
+   "merchant": "Amazon",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/rhS0A/3473927_1/re/300x300/qt/60/3473927_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/jack-jones-male-slim-fit-jeans-jjiglenn-jjoriginal-sq-270-noos-slim-fit-jeans-3473927",
+   "hotDate": "2026-11-28T22:33:30.000Z"
+  },
+  {
    "id": "3473919",
    "title": "[Membre] Machine à glaces et glaces à l'italienne 13-en-1 Ninja CREAMi Scoop &Swirl",
-   "temp": 170,
+   "temp": 434,
    "price": "199€",
    "merchant": "SharkNinja",
    "category": "High-Tech",
    "image": "https://static-pepper.dealabs.com/threads/raw/fBiaD/3473919_1/re/300x300/qt/60/3473919_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/ninja-scoop-and-swirl-3473919",
-   "hotDate": "2026-11-28T19:21:06.000Z"
+   "date": "2026-11-28T17:32:30.000Z",
+   "hotDate": "2026-11-28T19:21:06.000Z",
+   "top": 25,
+   "wasTop": true
+  },
+  {
+   "id": "3473916",
+   "title": "Cyberpunk 2077 - Dématérialisé (DRM Free - Dématérialisé)",
+   "temp": 153,
+   "price": "17,99€",
+   "merchant": "GOG",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/DoUAk/3473916_1/re/300x300/qt/60/3473916_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/cyberpunk-2077-dematerialise-drm-free-3473916",
+   "hotDate": "2026-11-28T22:44:12.000Z"
   },
   {
    "id": "3473911",
    "title": "Sélection de jeans Levi's 511 Slim homme en promotion - Ex : Jean Levi's 511 Slim Throttle, Tailles W26 au W40",
-   "temp": 317,
-   "price": "30,90€",
+   "temp": 1094,
+   "price": "30,9€",
    "merchant": "Amazon",
    "category": "Mode & Accessoires",
    "image": "https://static-pepper.dealabs.com/threads/raw/FcK3A/3473911_1/re/300x300/qt/60/3473911_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/selection-de-jeans-levis-511-slim-homme-en-promotion-ex-jean-levis-511-slim-throttle-du-w26-au-w40-3473911",
-   "hotDate": "2026-11-28T18:49:36.000Z"
+   "date": "2026-11-28T17:21:01.000Z",
+   "hotDate": "2026-11-28T18:49:36.000Z",
+   "top": 4,
+   "wasTop": true
   },
   {
    "id": "3473906",
@@ -363,6 +764,17 @@
    "hotDate": "2026-11-28T19:42:10.000Z"
   },
   {
+   "id": "3473885",
+   "title": "Pack Clavier et Souris sans fil Logitech MK250 - Bluetooth (Via 14,99€ sur la carte Auchan)",
+   "temp": 152,
+   "price": "15€",
+   "merchant": "Auchan",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/wnBsk/3473885_1/re/300x300/qt/60/3473885_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-sans-fil-logitech-mk250-bluetooth-via-1499eur-sur-la-carte-auchan-3473885",
+   "hotDate": "2026-11-28T23:25:46.000Z"
+  },
+  {
    "id": "3473873",
    "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl Day One Edition sur PS5",
    "temp": 140,
@@ -383,8 +795,53 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/bPBxm/3473872_1/re/300x300/qt/60/3473872_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/chargeur-secteur-samsung-60w-usb-c-via-odr-20eur-3473872",
    "date": "2026-11-28T16:27:13.000Z",
-   "top": 9,
    "wasTop": true
+  },
+  {
+   "id": "3473863",
+   "title": "Smartphone 6,59\" Oppo Find X9 - RAM 12 Go, 512 Go",
+   "temp": 147,
+   "price": "749,90€",
+   "merchant": "Oppo",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/IgWZj/3473863_1/re/300x300/qt/60/3473863_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/oppo-find-x9-12-go-ram-512-go-ecran-amoled-120-hz-triple-camera-50-mp-3473863",
+   "hotDate": "2026-11-28T23:01:18.000Z"
+  },
+  {
+   "id": "3473812",
+   "title": "[Habitants] Séance de Cinéma Offerte pour le Film \"Billie : À La Croisée Des Mondes\" - Théâtre Gérard Philipe, Somain (59)",
+   "temp": 415,
+   "category": "Culture & Divertissement",
+   "image": "https://static-pepper.dealabs.com/threads/raw/e5KCo/3473812_1/re/300x300/qt/60/3473812_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/habitants-seance-de-cinema-offerte-pour-le-film-billie-a-la-croisee-des-mondes-theatre-gerard-philipe-somain-59-3473812",
+   "date": "2026-11-28T15:19:14.000Z",
+   "top": 27,
+   "wasTop": true
+  },
+  {
+   "id": "3473804",
+   "title": "[Lidl+] Nettoyeur haute pression Parkside PHD 13 H7- Rezé (44)",
+   "temp": 519,
+   "price": "12,25€",
+   "merchant": "Lidl",
+   "category": "Jardin & Bricolage",
+   "image": "https://static-pepper.dealabs.com/threads/raw/oHhJ8/3473804_1/re/300x300/qt/60/3473804_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
+   "date": "2026-11-28T15:09:20.000Z",
+   "top": 20,
+   "wasTop": true
+  },
+  {
+   "id": "3473803",
+   "title": "PC Portable 15,6'' Lenovo IdeaPad Slim 3 FHD AMD Ryzen 5 40 8/256 Go SSD Windows 11, Azerty",
+   "temp": 143,
+   "price": "399,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/CqDjC/3473803_1/re/300x300/qt/60/3473803_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/lenovo-ideapad-slim-3-pc-portable-r5-8go-256go-sans-chargeur-3473803",
+   "hotDate": "2026-11-28T23:03:22.000Z"
   },
   {
    "id": "3473770",
@@ -396,6 +853,30 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/7rxZR/3473770_1/re/300x300/qt/60/3473770_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/montre-automatique-citizen-tsuyosa-nk5010-51x-saphir-petite-seconde-40mm-via-remise-au-panier-3473770",
    "hotDate": "2026-11-28T19:06:30.000Z"
+  },
+  {
+   "id": "3473766",
+   "title": "Disque dur PNY CS900 500Go SSD Interne SATA III 2.5\"",
+   "temp": 379,
+   "price": "59,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/ToxlR/3473766_1/re/300x300/qt/60/3473766_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/pny-cs900-500go-ssd-interne-sata-iii-25-3473766",
+   "date": "2026-11-28T14:20:10.000Z",
+   "top": 30,
+   "wasTop": true
+  },
+  {
+   "id": "3473762",
+   "title": "Séance de Cinéma Offerte pour le Film \"Billie : À La Croisée Des Mondes\" - Cinéma Maison De Marsannay, Marsannay-la-Côte (21)",
+   "temp": 475,
+   "category": "Culture & Divertissement",
+   "image": "https://static-pepper.dealabs.com/threads/raw/byxkT/3473762_1/re/300x300/qt/60/3473762_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/seance-de-cinema-offerte-pour-le-film-billie-a-la-croisee-des-mondes-cinema-maison-de-marsannay-marsannay-la-cote-21-3473762",
+   "date": "2026-11-28T14:17:13.000Z",
+   "top": 23,
+   "wasTop": true
   },
   {
    "id": "3473748",
@@ -418,20 +899,19 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/1REol/3473737_1/re/300x300/qt/60/3473737_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/the-witcher-3-sur-ps5-3473737",
    "date": "2026-11-28T13:48:42.000Z",
-   "top": 18,
    "wasTop": true
   },
   {
    "id": "3473710",
    "title": "Clair Obscur Expédition 33 sur PS5",
-   "temp": 637,
+   "temp": 875,
    "price": "29,99€",
    "merchant": "JoyBuy",
    "category": "Consoles & Jeux vidéo",
    "image": "https://static-pepper.dealabs.com/threads/raw/6G1V3/3473710_1/re/300x300/qt/60/3473710_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/clair-obscur-expedition-33-sur-ps5-3473710",
    "date": "2026-11-28T13:20:34.000Z",
-   "top": 12,
+   "top": 6,
    "wasTop": true
   },
   {
@@ -444,20 +924,43 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/Ligdo/3473704_1/re/300x300/qt/60/3473704_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/netac-nvme-ssd-m2-1-to-nv3000-3473704",
    "date": "2026-11-28T13:10:46.000Z",
-   "top": 29,
    "wasTop": true
+  },
+  {
+   "id": "3473699",
+   "title": "Lampe Gifi - effet pierre, Ø31xH131cm",
+   "temp": 127,
+   "price": "24,99€",
+   "merchant": "GiFi",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/zjDuK/3473699_1/re/300x300/qt/60/3473699_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/lampe-gifi-3473699",
+   "hotDate": "2026-11-28T23:36:01.000Z"
   },
   {
    "id": "3473696",
    "title": "Gran Turismo 7 pour PlayStation 5",
-   "temp": 459,
+   "temp": 652,
    "price": "30,5€",
    "merchant": "Amazon",
    "category": "Consoles & Jeux vidéo",
    "image": "https://static-pepper.dealabs.com/threads/raw/6ElB6/3473696_1/re/300x300/qt/60/3473696_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/jeu-ps5-gran-turismo-7-3473696",
    "date": "2026-11-28T13:04:36.000Z",
-   "top": 21,
+   "top": 12,
+   "wasTop": true
+  },
+  {
+   "id": "3473684",
+   "title": "Coffre-fort Arregui Socket 2,5L invisible prise de courant (vendeur tiers)",
+   "temp": 545,
+   "price": "52,15€",
+   "merchant": "Amazon",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/9CAQL/3473684_1/re/300x300/qt/60/3473684_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/coffre-fort-arregui-socket-25l-invisible-prise-de-courant-vendeur-tiers-3473684",
+   "date": "2026-11-28T12:52:02.000Z",
+   "top": 17,
    "wasTop": true
   },
   {
@@ -470,6 +973,30 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/Q7YAI/3473681_1/re/300x300/qt/60/3473681_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/blu-ray-4k-terminator-2-le-jugement-dernier-3473681",
    "hotDate": "2026-11-28T18:17:46.000Z"
+  },
+  {
+   "id": "3473670",
+   "title": "Doudoune sans coutures Uniqlo",
+   "temp": 140,
+   "price": "169,90€",
+   "merchant": "Uniqlo",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Di8G3/3473670_1/re/300x300/qt/60/3473670_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/doudoune-sans-coutures-uniqlo-3473670",
+   "hotDate": "2026-11-28T23:00:49.000Z"
+  },
+  {
+   "id": "3473666",
+   "title": "Stray sur PC (Dématerilisé - Steam)",
+   "temp": 382,
+   "price": "10€",
+   "merchant": "ShopTo",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Vgovd/3473666_1/re/300x300/qt/60/3473666_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/stray-sur-pc-dematerilise-steam-3473666",
+   "date": "2026-11-28T12:27:27.000Z",
+   "top": 29,
+   "wasTop": true
   },
   {
    "id": "3473665",
@@ -485,14 +1012,14 @@
   {
    "id": "3473663",
    "title": "Légendes Pokémon : Z-A sur Nintendo Switch 2 Edition (Via 25,99€ sur la Carte fidélité)",
-   "temp": 401,
+   "temp": 523,
    "price": "26€",
    "merchant": "Auchan",
    "category": "Consoles & Jeux vidéo",
    "image": "https://static-pepper.dealabs.com/threads/raw/4oQuf/3473663_1/re/300x300/qt/60/3473663_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/legendes-pokemon-z-a-sur-nintendo-switch-2-edition-via-2599eur-sur-la-carte-fidelite-3473663",
    "date": "2026-11-28T12:19:07.000Z",
-   "top": 28,
+   "top": 19,
    "wasTop": true
   },
   {
@@ -507,16 +1034,29 @@
    "hotDate": "2026-11-28T19:53:14.000Z"
   },
   {
+   "id": "3473660",
+   "title": "Outer Wilds sur PC (Dématérialisé - Steam)",
+   "temp": 403,
+   "price": "7,74€",
+   "merchant": "ShopTo",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/vEBPp/3473660_1/re/300x300/qt/60/3473660_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/outer-wilds-sur-pc-dematerialise-steam-3473660",
+   "date": "2026-11-28T12:17:05.000Z",
+   "top": 28,
+   "wasTop": true
+  },
+  {
    "id": "3473656",
    "title": "Kit Ram DDR5 16 Go (2×8 Go) Corsair Vengeance RGB RS 5200 MHz CL40",
-   "temp": 402,
+   "temp": 538,
    "price": "249,99€",
    "merchant": "Amazon",
    "category": "High-Tech",
    "image": "https://static-pepper.dealabs.com/threads/raw/OHsbc/3473656_1/re/300x300/qt/60/3473656_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/kit-ram-ddr5-16-go-28-go-corsair-vengeance-rgb-rs-5200-mhz-cl40-gris-cmg16gx5m2b5200z40-3473656",
    "date": "2026-11-28T12:09:41.000Z",
-   "top": 27,
+   "top": 18,
    "wasTop": true
   },
   {
@@ -599,7 +1139,7 @@
   {
    "id": "3473643",
    "title": "Table basse VASAGLE BARNET - plateau relevable, 2 tiroirs de rangement, 100 x 50 x 48/63 cm, couleur Marron Camel + Noir D'encre",
-   "temp": 411,
+   "temp": 560,
    "price": "68,16€",
    "merchant": "Songmics",
    "category": "Maison & Habitat",
@@ -607,7 +1147,7 @@
    "link": "https://www.dealabs.com/bons-plans/table-basse-vasagle-barnet-avec-plateau-relevable-et-2-tiroirs-de-rangement-100-x-50-cm-3473643",
    "date": "2026-11-28T11:49:24.000Z",
    "fresh": true,
-   "top": 25,
+   "top": 16,
    "wasTop": true
   },
   {
@@ -769,12 +1309,14 @@
   {
    "id": "3473620",
    "title": "Pommeau de Douche Hansgrohe Pulsify S, 6 L/Min Ecosmart+ - Chromé",
+   "temp": 140,
    "price": "22,78€",
    "merchant": "Amazon",
    "category": "Maison & Habitat",
    "image": "https://static-pepper.dealabs.com/threads/raw/lF2Dx/3473620_1/re/300x300/qt/60/3473620_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/hansgrohe-pommeau-de-douche-pulsify-s-6-lmin-ecosmart-chrome-3473620",
    "date": "2026-11-28T11:21:40.000Z",
+   "hotDate": "2026-11-28T23:35:28.000Z",
    "fresh": true
   },
   {
@@ -811,12 +1353,14 @@
   {
    "id": "3473616",
    "title": "Bottes Dr. Martens 1460 - Tailles du 39 au 46",
+   "temp": 130,
    "price": "89,90€",
    "merchant": "Dakonda",
    "category": "Mode & Accessoires",
    "image": "https://static-pepper.dealabs.com/threads/raw/mwVEh/3473616_1/re/300x300/qt/60/3473616_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/bottes-dr-martens-1460-tailles-du-39-au-45-3473616",
    "date": "2026-11-28T11:14:53.000Z",
+   "hotDate": "2026-11-28T23:30:49.000Z",
    "fresh": true
   },
   {
@@ -854,13 +1398,16 @@
   {
    "id": "3473601",
    "title": "Lot de 20 Panneaux Acoustiques en Latte de Bois 3D - 30 x 60 cm (via coupon)",
-   "temp": 183,
+   "temp": 430,
    "price": "59,99€",
    "merchant": "JoyBuy",
    "category": "Maison & Habitat",
    "image": "https://static-pepper.dealabs.com/threads/raw/VGo9O/3473601_1/re/300x300/qt/60/3473601_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/lot-de-20-panneaux-acoustiques-en-latte-de-bois-3d-30-x-60-cm-via-coupon-3473601",
-   "hotDate": "2026-11-28T18:46:08.000Z"
+   "date": "2026-11-28T10:50:19.000Z",
+   "hotDate": "2026-11-28T18:46:08.000Z",
+   "top": 26,
+   "wasTop": true
   },
   {
    "id": "3473588",
@@ -887,7 +1434,7 @@
   {
    "id": "3473549",
    "title": "Console Nintendo Switch 2 (via 100€ en bons d'achats) Chambly (60) et Fagnieres (51)",
-   "temp": 839,
+   "temp": 1103,
    "price": "349€",
    "merchant": "E.Leclerc",
    "category": "Consoles & Jeux vidéo",
@@ -895,13 +1442,24 @@
    "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-batterie-remplacable-via-100eur-en-bons-dachats-eleclerc-chambly-60-3473549",
    "date": "2026-11-28T10:21:35.000Z",
    "hotDate": "2026-11-28T10:36:48.000Z",
-   "top": 7,
+   "top": 3,
    "wasTop": true
+  },
+  {
+   "id": "3473545",
+   "title": "Voiture Renault Symbioz Techno 1.2 Eco-G 120 GPL - Boîte manuelle 6 vitesses, GPS openR link 10,4\" (Carte grise et malus inclus)",
+   "temp": 159,
+   "price": "25 600€",
+   "merchant": "LMDA",
+   "category": "Auto-Moto",
+   "image": "https://static-pepper.dealabs.com/threads/raw/c1sR1/3473545_1/re/300x300/qt/60/3473545_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/voiture-renault-symbioz-techno-12-eco-g-120-gpl-boite-manuelle-6-vitesses-gps-openr-link-104-carte-grise-et-malus-inclus-3473545",
+   "hotDate": "2026-11-28T22:37:35.000Z"
   },
   {
    "id": "3473525",
    "title": "Boîtier Philips Hue Play HDMI Sync Box 4K (via coupon)",
-   "temp": 430,
+   "temp": 567,
    "price": "104,86€",
    "merchant": "Amazon.de",
    "category": "High-Tech",
@@ -909,8 +1467,19 @@
    "link": "https://www.dealabs.com/bons-plans/boitier-philips-hue-play-hdmi-sync-box-4k-via-remise-au-panier-3473525",
    "date": "2026-11-28T09:43:16.000Z",
    "hotDate": "2026-11-28T10:34:25.000Z",
-   "top": 23,
+   "top": 15,
    "wasTop": true
+  },
+  {
+   "id": "3473524",
+   "title": "Smartphone 6,83’’ Redmi Note 17 Pro Xiaomi - 6/256Go, 1,5k, 120Hz, 8340mAh, HyperCharge 67W, IP68, bleu ou noir (via paiement Paypal)",
+   "temp": 139,
+   "price": "227,69€",
+   "merchant": "AliExpress",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/C75e3/3473524_1/re/300x300/qt/60/3473524_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/smartphone-683-redmi-note-17-pro-xiaomi-6256go-15k-120hz-batterie-8340mah-hypercharge-67w-ip68-bleu-ou-noir-via-paypal-3473524",
+   "hotDate": "2026-11-28T23:09:25.000Z"
   },
   {
    "id": "3473512",
@@ -937,7 +1506,7 @@
   {
    "id": "3473502",
    "title": "TV 85\" Mini LED TCL 85C69K PRO - 2026, 216 cm (via ODR 100€ + 10% remise panier)",
-   "temp": 412,
+   "temp": 584,
    "price": "952,09€",
    "merchant": "Boulanger",
    "category": "High-Tech",
@@ -945,50 +1514,64 @@
    "link": "https://www.dealabs.com/bons-plans/tv-mini-led-tcl-85c69k-pro-2026-85-216-cm-via-odr-100eur-10-dans-le-panier-3473502",
    "date": "2026-11-28T09:26:10.000Z",
    "hotDate": "2026-11-28T11:33:11.000Z",
-   "top": 24,
+   "top": 14,
    "wasTop": true
   },
   {
    "id": "3473493",
    "title": "[Adhérents] PC Portable 16\" IdeaPad Slim 5 16IMH10 - OLED WUXGA, Ultra 9 185H, RAM 32 Go, SSD NVMe 1 To, Intel Arc, Windows 11",
-   "temp": 136,
-   "price": "1 026,39€",
+   "temp": 449,
+   "price": "1026,39€",
    "merchant": "Fnac",
    "category": "High-Tech",
    "image": "https://static-pepper.dealabs.com/threads/raw/k9L1N/3473493_1/re/300x300/qt/60/3473493_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/adherents-pc-portable-16-ideapad-slim-5-16imh10-oled-wuxga-ultra-9-185h-ram-32-go-ssd-nvme-1-to-intel-arc-windows-11-3473493",
-   "hotDate": "2026-11-28T11:29:41.000Z"
+   "date": "2026-11-28T09:18:35.000Z",
+   "hotDate": "2026-11-28T11:29:41.000Z",
+   "top": 24,
+   "wasTop": true
+  },
+  {
+   "id": "3473491",
+   "title": "Friteuse à air chaud Airfryer Philips Série 1000 NA150/00 (via ODR 10€)",
+   "temp": 121,
+   "price": "56,15€",
+   "merchant": "E.Leclerc",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/zFWsR/3473491_1/re/300x300/qt/60/3473491_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/friteuse-a-air-chaud-airfryer-philips-serie-1000-na15000-3473491",
+   "hotDate": "2026-11-28T22:31:13.000Z"
   },
   {
    "id": "3473486",
    "title": "Lot de 2 Pantalon Homme Jack & Jones - Plusieurs Tailles disponibles",
-   "temp": 468,
+   "temp": 668,
    "price": "22,49€",
    "merchant": "Amazon",
    "category": "Mode & Accessoires",
    "image": "https://static-pepper.dealabs.com/threads/raw/qPwUn/3473486_1/re/300x300/qt/60/3473486_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/lot-de-2-pantalon-homme-jack-jones-plusieurs-tailles-disponibles-3473486",
    "date": "2026-11-28T09:10:57.000Z",
-   "top": 20,
+   "top": 11,
    "wasTop": true
   },
   {
    "id": "3473467",
    "title": "Ponceuse Excentrique filaire Mirka Deros II 5650CV - Brushless, 2 Plateaux Ø125 ou 150mm, 400W, en Coffret Systainer",
-   "temp": 780,
+   "temp": 1024,
    "price": "399,25€",
    "merchant": "Amazon",
    "category": "Jardin & Bricolage",
    "image": "https://static-pepper.dealabs.com/threads/raw/BJEBh/3473467_1/re/300x300/qt/60/3473467_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/ponceuse-excentrique-filaire-mirka-deros-ii-5650cv-brushless-2-plateaux-o125-ou-150mm-400w-en-coffret-systainer-3473467",
    "date": "2026-11-28T08:55:08.000Z",
-   "top": 8,
+   "top": 5,
    "wasTop": true
   },
   {
    "id": "3473442",
    "title": "Veste Superdry noir - Tailles S, L et 2XL",
-   "temp": 548,
+   "temp": 745,
    "price": "28,99€",
    "merchant": "Veepee",
    "category": "Mode & Accessoires",
@@ -996,7 +1579,7 @@
    "link": "https://www.dealabs.com/bons-plans/veste-superdry-noir-tailles-s-au-3xl-3473442",
    "date": "2026-11-28T08:36:09.000Z",
    "hotDate": "2026-11-28T11:52:54.000Z",
-   "top": 17,
+   "top": 8,
    "wasTop": true
   },
   {
@@ -1013,7 +1596,7 @@
   {
    "id": "3473436",
    "title": "Sélection de Doudoune Jott avec ou sans capuche en promotion - plusieurs tailles et couleurs disponibles Ex : Doudoune sans manche Tom",
-   "temp": 1006,
+   "temp": 1549,
    "price": "34,11€",
    "merchant": "Showroomprivé",
    "category": "Mode & Accessoires",
@@ -1021,19 +1604,32 @@
    "link": "https://www.dealabs.com/bons-plans/selection-de-doudoune-jott-avec-ou-sans-capuche-en-promotion-plusieurs-tailles-et-couleurs-disponibles-3473436",
    "date": "2026-11-28T08:29:50.000Z",
    "hotDate": "2026-11-28T11:45:22.000Z",
-   "top": 5,
+   "top": 2,
+   "wasTop": true
+  },
+  {
+   "id": "3473390",
+   "title": "Clavier Gaming e-Sport Razer Huntsman V3 HE Magnetic Tenkeyless 8 KHz",
+   "temp": 479,
+   "price": "59,99€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/lzNw2/3473390_1/re/300x300/qt/60/3473390_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/clavier-gaming-e-sport-razer-huntsman-v3-he-magnetic-tenkeyless-8-khz-3473390",
+   "date": "2026-11-28T07:57:43.000Z",
+   "top": 21,
    "wasTop": true
   },
   {
    "id": "3473381",
    "title": "Carburant à Prix Coûtant (SP95 à 1.37€) chez Leclerc Foetz (Frontaliers Luxembourg)",
-   "temp": 470,
+   "temp": 609,
    "price": "1,37€",
    "category": "Auto-Moto",
    "image": "https://static-pepper.dealabs.com/threads/raw/8CYX6/3473381_1/re/300x300/qt/60/3473381_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/carburant-a-prix-coutant-chez-leclerc-foetz-frontaliers-luxembourg-3473381",
    "date": "2026-11-28T07:48:11.000Z",
-   "top": 19,
+   "top": 13,
    "wasTop": true
   },
   {
@@ -1047,7 +1643,6 @@
    "link": "https://www.dealabs.com/bons-plans/tondeuse-barbe-rechargeable-philips-oneblade-pro-360-visage-corps-noir-3473380",
    "date": "2026-11-28T07:46:31.000Z",
    "hotDate": "2026-11-28T11:12:14.000Z",
-   "top": 6,
    "wasTop": true
   },
   {
@@ -1062,42 +1657,55 @@
    "hotDate": "2026-11-28T18:05:24.000Z"
   },
   {
+   "id": "3473333",
+   "title": "Lunettes Connectées Ray-Ban Meta Gen 2 Wayfarer - Noir Mat, Caméra 12 MP, Vidéo 3K Ultra HD, Commande Vocale",
+   "temp": 478,
+   "price": "274,25€",
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/s5vWe/3473333_1/re/300x300/qt/60/3473333_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/ray-ban-meta-gen-2-wayfarer-lunettes-connectees-ia-noir-mat-camera-12-mp-video-3k-ultra-hd-commande-vocale-batterie-8h-transparents-3473333",
+   "date": "2026-11-28T07:07:08.000Z",
+   "top": 22,
+   "wasTop": true
+  },
+  {
    "id": "3473332",
    "title": "Lot de 10 steaks hachés Charal Grand Cru Race Charolaise ou Limousine - 1kg (via 8,18€ en bon d'achat)",
-   "temp": 658,
+   "temp": 868,
    "price": "8,17€",
    "merchant": "Carrefour",
    "category": "Épicerie & Courses",
    "image": "https://static-pepper.dealabs.com/threads/raw/213eo/3473332_1/re/300x300/qt/60/3473332_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/lot-de-10-steaks-haches-charal-grand-cru-race-charolaise-ou-limousine-1kg-via-818eur-en-bon-dachat-3473332",
    "date": "2026-11-28T07:30:20.000Z",
-   "top": 10,
+   "top": 7,
    "wasTop": true
   },
   {
    "id": "3473331",
    "title": "Aspirateur balai sans fil Dyson Cyclone V10 FLuffy - 150 Airwatts, Autonomie 60 min, Brosse Fluffy (Via 59,80€ fidélité)",
-   "temp": 556,
+   "temp": 675,
    "price": "239,2€",
    "merchant": "Carrefour",
    "category": "Maison & Habitat",
    "image": "https://static-pepper.dealabs.com/threads/raw/6zypx/3473331_1/re/300x300/qt/60/3473331_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/aspirateur-balai-sans-fil-dyson-cyclone-v10-fluffy-via-5980eur-fidelite-21920eur-en-drive-pour-les-nouveaux-clients-3473331",
    "date": "2026-11-28T07:06:45.000Z",
-   "top": 15,
+   "top": 10,
    "wasTop": true
   },
   {
    "id": "3473320",
    "title": "LEGO Creator Titanic 10294 - 9090 pièces + 2 GWP",
-   "temp": 1169,
+   "temp": 1576,
    "price": "577,99€",
    "merchant": "Lego",
    "category": "Famille & Enfants",
    "image": "https://static-pepper.dealabs.com/threads/raw/eK1uq/3473320_1/re/300x300/qt/60/3473320_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/titanic-lego-creator-10294-2-gwp-3473320",
    "date": "2026-11-28T06:45:32.000Z",
-   "top": 4,
+   "top": 1,
    "wasTop": true
   },
   {
@@ -1223,7 +1831,7 @@
   {
    "id": "3473262",
    "title": "Friteuse à air chaud Airfryer Philips Série 3000 NA351/00 - 2 Bacs, 9L, 8 préréglages, 2750W (Via ODR 10€ et avantage carte)",
-   "temp": 551,
+   "temp": 714,
    "price": "68,54€",
    "merchant": "E.Leclerc",
    "category": "Maison & Habitat",
@@ -1231,7 +1839,7 @@
    "link": "https://www.dealabs.com/bons-plans/carte-eleclerc-airfryer-philips-serie-3000-na35100-2-bacs-9l-8-prereglages-2750w-via-odr-20eur-3473262",
    "date": "2026-11-28T01:45:22.000Z",
    "fresh": true,
-   "top": 16,
+   "top": 9,
    "wasTop": true
   },
   {
@@ -1266,7 +1874,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/8Nqrv/3473254_1/re/300x300/qt/60/3473254_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/expresso-broyeur-philips-ep233940-3473254",
    "date": "2026-11-28T06:04:43.000Z",
-   "top": 22,
    "wasTop": true
   },
   {
@@ -1447,7 +2054,6 @@
    "link": "https://www.dealabs.com/bons-plans/machine-a-cafe-expresso-avec-broyeur-philips-omnia-serie-1200-ep122400-15-bars-ecran-tactile-mousseur-a-lait-3473236",
    "date": "2026-11-28T00:41:11.000Z",
    "fresh": true,
-   "top": 3,
    "wasTop": true
   },
   {
@@ -1473,6 +2079,17 @@
    "fresh": true
   },
   {
+   "id": "3473204",
+   "title": "Astérix & Obélix XXL Collection: Asterix & Obelix XXL: Romastered + XXL 2 + XXL 3 sur Xbox One & Series X|S et PC (Dématérialisé)",
+   "temp": 141,
+   "price": "3,99€",
+   "merchant": "Xbox Store",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/0ImBE/3473204_1/re/300x300/qt/60/3473204_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/asterix-obelix-xxl-collection-asterix-obelix-xxl-romastered-xxl-2-xxl-3-sur-xbox-one-series-xs-dematerialise-3473204",
+   "hotDate": "2026-11-28T22:19:59.000Z"
+  },
+  {
    "id": "3473155",
    "title": "1 Outils Festool acheté parmi une sélection = Perceuse-visseuse sans fil TXS 18 PLUS avec chargeur + 2 batteries de 4,0 Ah offerte (via ODR)",
    "temp": 573,
@@ -1480,7 +2097,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/ENPDh/3473155_1/re/300x300/qt/60/3473155_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/bonus-weeks-festool-perceuse-visseuse-sans-fil-txs-18-offerte-3473155",
    "date": "2026-11-27T22:32:08.000Z",
-   "top": 14,
    "wasTop": true
   },
   {
@@ -1507,7 +2123,6 @@
    "link": "https://www.dealabs.com/bons-plans/manette-sans-fil-sony-dualsense-edge-ps5-pc-3473150",
    "date": "2026-11-27T22:25:12.000Z",
    "hotDate": "2026-11-27T23:57:53.000Z",
-   "top": 11,
    "wasTop": true
   },
   {
@@ -1520,7 +2135,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/IDNHV/3473134_1/re/300x300/qt/60/3473134_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/ssokz-openrun-noir-casque-a-conduction-osseuse-3473134",
    "date": "2026-11-27T22:11:46.000Z",
-   "top": 26,
    "wasTop": true
   },
   {
@@ -1534,7 +2148,6 @@
    "link": "https://www.dealabs.com/bons-plans/alienware-aw2725d-27-qhd-2560x1440-280hz-qd-oled-3473122",
    "date": "2026-11-27T21:59:33.000Z",
    "hotDate": "2026-11-28T00:02:45.000Z",
-   "top": 1,
    "wasTop": true
   },
   {
@@ -1592,7 +2205,6 @@
    "link": "https://www.dealabs.com/bons-plans/cyberpunk-2077-pc-steam-3473080",
    "date": "2026-11-27T21:18:55.000Z",
    "fresh": true,
-   "top": 2,
    "wasTop": true
   },
   {
@@ -2013,6 +2625,17 @@
    "hotDate": "2026-11-27T20:38:02.000Z"
   },
   {
+   "id": "3472847",
+   "title": "Lot de 24 boîtes de pâtée pour chat Purina Gourmet Gold Cœur Doux au poulet – 85 g par boîte, 2,04 kg ( Prévoyez et Économisez)",
+   "temp": 132,
+   "price": "11,69€",
+   "merchant": "Amazon",
+   "category": "Épicerie & Courses",
+   "image": "https://static-pepper.dealabs.com/threads/raw/IMA7r/3472847_1/re/300x300/qt/60/3472847_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/lot-de-24-boites-de-patee-pour-chat-purina-gourmet-gold-coeur-doux-au-poulet-85-g-par-boite-204-kg-prevoyez-et-economisez-3472847",
+   "hotDate": "2026-11-28T22:45:33.000Z"
+  },
+  {
    "id": "3472800",
    "title": "Ecran PC 27\" Asus Rog Strix OLED XG27AQWMG - OLED QHD, 280 Hz, Compatible G-Sync (frontaliers Belgique)",
    "temp": 126,
@@ -2080,8 +2703,18 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/wRXdx/3472751_1/re/300x300/qt/60/3472751_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/carte-eleclerc-34-de-remise-immediate-sur-une-selection-philips-ex-machine-a-expresso-philips-ep082000-3472751",
    "date": "2026-11-27T23:02:00.000Z",
-   "top": 13,
    "wasTop": true
+  },
+  {
+   "id": "3472715",
+   "title": "Sel pour lave-vaisselle by Amazon - 2Kg (Via remise au Panier)",
+   "temp": 112,
+   "price": "1,84€",
+   "merchant": "Amazon",
+   "category": "Maison & Habitat",
+   "image": "https://static-pepper.dealabs.com/threads/raw/DyIIu/3472715_1/re/300x300/qt/60/3472715_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/sel-pour-lave-vaisselle-by-amazon-2kg-via-remise-au-panier-3472715",
+   "hotDate": "2026-11-29T00:26:06.000Z"
   },
   {
    "id": "3472698",
@@ -2204,6 +2837,17 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/Os6YB/3472621_1/re/300x300/qt/60/3472621_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-27-aoc-q27g42xe-qhd-ips-180-hz-10899-eur-3472621",
    "hotDate": "2026-11-27T23:34:04.000Z"
+  },
+  {
+   "id": "3472609",
+   "title": "Souris gamer sans fil Logitech G305 + tapis de souris Logitech G240 - Noir",
+   "temp": 126,
+   "price": "22,99€",
+   "merchant": "Cdiscount",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/qwtGt/3472609_1/re/300x300/qt/60/3472609_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/souris-gamer-sans-fil-logitech-g305-tapis-de-souris-logitech-g240-noir-3472609",
+   "hotDate": "2026-11-28T23:55:56.000Z"
   },
   {
    "id": "3472607",
@@ -2799,39 +3443,6 @@
    "fresh": true
   },
   {
-   "id": "3472145",
-   "title": "Chaise gaming enfant Superman simili cuir Subsonic",
-   "price": "28,89€",
-   "merchant": "TradeInn",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/cKl70/3472145_1/re/300x300/qt/60/3472145_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/subsonic-chaise-gaming-enfant-superman-simili-cuir-3472145",
-   "date": "2026-11-27T11:48:45.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3472140",
-   "title": "Chaise de Bureau Sihoo M57 - Ergonomique en Maille, Support Lombaire, Noir (Vendeur Tiers)",
-   "price": "179,99€",
-   "merchant": "Amazon",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tCuSh/3472140_1/re/300x300/qt/60/3472140_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/sihoo-m57-3472140",
-   "date": "2026-11-27T11:44:13.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3472139",
-   "title": "Caméra d'action DJI Osmo Nano Bundle Standard - 128 Go",
-   "price": "281,34€",
-   "merchant": "Amazon.de",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/UG3EX/3472139_1/re/300x300/qt/60/3472139_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/camera-daction-dji-osmo-nano-bundle-standard-128-go-3472139",
-   "date": "2026-11-27T11:43:43.000Z",
-   "fresh": true
-  },
-  {
    "id": "3472131",
    "title": "Jeu de société Unlock Space Cowboys (Via 10€ sur la carte)",
    "temp": 123,
@@ -2880,17 +3491,6 @@
    "wasTop": true
   },
   {
-   "id": "3472083",
-   "title": "Batterie solaire Zendure Solarflow 4000mix Ac+",
-   "price": "1 839€",
-   "merchant": "Solarchoc",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/2GKcO/3472083_1/re/300x300/qt/60/3472083_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/batterie-solaire-zendure-solarflow-4000mix-ac-3472083",
-   "date": "2026-11-27T11:43:47.000Z",
-   "fresh": true
-  },
-  {
    "id": "3472081",
    "title": "Dead Age 2 Gratuit sur PC (Dématérialisé)",
    "temp": 655,
@@ -2901,17 +3501,6 @@
    "date": "2026-11-27T11:09:53.000Z",
    "hotDate": "2026-11-27T11:58:16.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3472062",
-   "title": "Batterie solaire Zendure Solarflow 1600ac+",
-   "price": "599€",
-   "merchant": "Solarchoc",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/8d2wp/3472062_1/re/300x300/qt/60/3472062_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/batterie-solaire-zendure-solarflow-1600ac-3472062",
-   "date": "2026-11-27T11:43:46.000Z",
-   "fresh": true
   },
   {
    "id": "3472060",
@@ -3015,17 +3604,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/wEc9l/3471949_1/re/300x300/qt/60/3471949_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-samsung-galaxy-buds-4-pro-blanc-avec-chargeur-3471949",
    "hotDate": "2026-11-27T23:53:22.000Z"
-  },
-  {
-   "id": "3471942",
-   "title": "Assassin's Creed Mirage Édition Deluxe sur PS5",
-   "temp": 127,
-   "price": "16,99€",
-   "merchant": "Amazon",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/82UpE/3471942_1/re/300x300/qt/60/3471942_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/assassins-creed-mirage-edition-deluxe-ps5-3471942",
-   "hotDate": "2026-11-27T11:34:22.000Z"
   },
   {
    "id": "3471936",
@@ -3185,6 +3763,17 @@
    "hotDate": "2026-11-27T23:13:14.000Z"
   },
   {
+   "id": "3471718",
+   "title": "It Takes Two - Version numérique sur Xbox One et Xbox Series X|S (Dématérialisé)",
+   "temp": 118,
+   "price": "7,99€",
+   "merchant": "Xbox Store",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/vl06B/3471718_1/re/300x300/qt/60/3471718_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/it-takes-two-version-numerique-sur-xbox-one-et-xbox-series-xs-dematerialise-3471718",
+   "hotDate": "2026-11-29T00:31:05.000Z"
+  },
+  {
    "id": "3471714",
    "title": "Montre conenctée Huawei watch Fit 5",
    "temp": 102,
@@ -3230,17 +3819,6 @@
    "wasTop": true
   },
   {
-   "id": "3471676",
-   "title": "Casque Bluetooth Sony WH-1000XM4C - Réduction de bruit active, Hi-Res Audio, LDAC, Bluetooth multipoint, autonomie 27 h",
-   "temp": 185,
-   "price": "169,99€",
-   "merchant": "Darty",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/zja7l/3471676_1/re/300x300/qt/60/3471676_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/casque-bluetooth-sony-wh-1000xm4c-reduction-de-bruit-active-hi-res-audio-ldac-bluetooth-multipoint-autonomie-27-h-3471676",
-   "hotDate": "2026-11-27T11:01:29.000Z"
-  },
-  {
    "id": "3471654",
    "title": "Micro-Casque sans fil Steelseries Arctis Nova 7P Gen 2 Blanc -PS5, Switch, PC - jusqu'à 50 heures",
    "temp": 149,
@@ -3250,17 +3828,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/paZoy/3471654_1/re/300x300/qt/60/3471654_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/casque-gamer-steelseries-arctis-nova-7p-gen-2-blanc-sans-fil-ps5-switch-pc-jusqua-50-heures-3471654",
    "hotDate": "2026-11-27T23:33:49.000Z"
-  },
-  {
-   "id": "3471631",
-   "title": "SSD interne Samsung 990 EVO Plus - M.2 NVMe PCIe 4.0 x4 / 5.0 x2, 2To, jusqu’à 7250/6300 Mo/s",
-   "temp": 166,
-   "price": "274,99€",
-   "merchant": "Cdiscount",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Uz8AK/3471631_1/re/300x300/qt/60/3471631_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/ssd-interne-samsung-990-evo-plus-m2-nvme-pcie-40-x4-50-x2-2to-jusqua-72506300-mos-3471631",
-   "hotDate": "2026-11-27T11:23:53.000Z"
   },
   {
    "id": "3471626",
@@ -3356,28 +3923,6 @@
    "wasTop": true
   },
   {
-   "id": "3471538",
-   "title": "Lot de 2 vannes d'eau connectées SONOFF SWV Zigbee 3.0 - arrosage automatique programmable, suivi de consommation, IP55, piles AA",
-   "temp": 120,
-   "price": "36,55€",
-   "merchant": "AliExpress",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/OiLcv/3471538_1/re/300x300/qt/60/3471538_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-2-vannes-deau-connectees-sonoff-swv-zigbee-30-arrosage-automatique-programmable-suivi-de-consommation-ip55-piles-aa-3471538",
-   "hotDate": "2026-11-27T11:34:28.000Z"
-  },
-  {
-   "id": "3471531",
-   "title": "Tablette Apple iPad 11\" MD4E4TY-A - Puce A16, 128 Go, Wi-Fi, 2025, Argent",
-   "temp": 131,
-   "price": "372,65€",
-   "merchant": "ShopDutyFree",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/qEseK/3471531_1/re/300x300/qt/60/3471531_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/ipad-11-wi-fi-128-go-rose-3471531",
-   "hotDate": "2026-11-27T11:41:48.000Z"
-  },
-  {
    "id": "3471522",
    "title": "Jeu de Société Asmodee - Love Letter (via 3,96€ sur la Carte de Fidélité)",
    "temp": 147,
@@ -3434,6 +3979,15 @@
    "hotDate": "2026-11-27T20:51:50.000Z"
   },
   {
+   "id": "3471448",
+   "title": "Gratuité du réseau Star (Métro et bus) sur la métropole rennaise les 4 samedis avant Noël",
+   "temp": 109,
+   "category": "Voyages",
+   "image": "https://static-pepper.dealabs.com/threads/raw/qZLvr/3471448_1/re/300x300/qt/60/3471448_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/gratuite-du-reseau-star-sur-la-metropole-rennaise-les-4-samedis-avant-noel-3471448",
+   "hotDate": "2026-11-29T00:36:41.000Z"
+  },
+  {
    "id": "3471438",
    "title": "Lot de 5 Lames Philips OneBlade modèle QP450/50",
    "temp": 795,
@@ -3444,6 +3998,17 @@
    "link": "https://www.dealabs.com/bons-plans/lot-de-5-lames-philips-oneblade-3471438",
    "date": "2026-11-27T07:16:34.000Z",
    "wasTop": true
+  },
+  {
+   "id": "3471422",
+   "title": "TV 85\" Hisense 85E7S - QLED, 4K UHD, 144 Hz (via 298.50 € cagnottés)",
+   "temp": 127,
+   "price": "696,50€",
+   "merchant": "E.Leclerc",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/N2MMO/3471422_1/re/300x300/qt/60/3471422_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/tv-85-hisense-85e7s-pro-qled-4k-uhd-144hz-hdr10-dolby-vision-iq-vrr-allm-freesync-premium-smart-tv-via-29850-eur-cagnottes-3471422",
+   "hotDate": "2026-11-28T22:50:58.000Z"
   },
   {
    "id": "3471418",
@@ -3466,6 +4031,17 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/VvNa8/3471413_1/re/300x300/qt/60/3471413_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/lave-linge-hublot-beko-b3wft4451-10-kg-induction-l60cm-energyspin-1400-trsmin-classe-a-10-blanc-3471413",
    "hotDate": "2026-11-27T20:32:18.000Z"
+  },
+  {
+   "id": "3471370",
+   "title": "Clavier sans fil Logitech MX Keys S Plus avec Repose poignet - AZERTY (Graphite)",
+   "temp": 125,
+   "price": "74,99€",
+   "merchant": "JoyBuy",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/4kB1G/3471370_1/re/300x300/qt/60/3471370_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/clavier-sans-fil-logitech-mx-keys-s-plus-avec-repose-poignet-azerty-graphite-3471370",
+   "hotDate": "2026-11-28T23:19:16.000Z"
   },
   {
    "id": "3471362",
@@ -3527,6 +4103,17 @@
    "wasTop": true
   },
   {
+   "id": "3471259",
+   "title": "Enceinte sans fil JBL Flip 7 - Bluetooth, Différents Coloris Disponibles (Via 17,8€ sur la Carte de Fidélité)",
+   "temp": 130,
+   "price": "71,19€",
+   "merchant": "Carrefour",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/pSeso/3471259_1/re/300x300/qt/60/3471259_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/enceinte-portable-bluetooth-jbl-flip-7-differents-coloris-disponibles-via-1780eur-sur-carte-fidelite-3471259",
+   "hotDate": "2026-11-28T23:16:37.000Z"
+  },
+  {
    "id": "3471245",
    "title": "[Lidl+] Set Perceuse-visseuse sans fil 12V Parkside Performance PBSPA 12 E4 - 2 batteries, chargeur, accessoires inclus",
    "temp": 690,
@@ -3549,305 +4136,6 @@
    "link": "https://www.dealabs.com/bons-plans/lidl-set-4-outils-sans-fil-20v-parkside-performance-perceuse-a-percussion-visseuse-a-chocs-scie-sabre-lampe-led-2-bat-chargeur-3471231",
    "date": "2026-11-27T04:10:04.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3471220",
-   "title": "Carte Graphique PowerColor Reaper AMD Radeon RX 9070 GRE - 12Go GDDR6 (vendeur tiers)",
-   "temp": 108,
-   "price": "693,86€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/gTGoz/3471220_1/re/300x300/qt/60/3471220_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/carte-graphique-powercolor-reaper-amd-radeon-rx-9070-gre-12go-gddr6-3471220",
-   "hotDate": "2026-11-27T11:49:05.000Z"
-  },
-  {
-   "id": "3471217",
-   "title": "Tonies -50% sur votre 2ème produit acheté",
-   "merchant": "Tonies",
-   "category": "Famille & Enfants",
-   "image": "https://static-pepper.dealabs.com/merchants/raw/avatar/3832_1/re/352x352/qt/60/3832_1.jpg",
-   "link": "https://www.dealabs.com/codes-promo/tonies-50-sur-votre-2eme-produit-achete-3471217",
-   "date": "2026-11-27T03:00:05.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471216",
-   "title": "[The Corner] Écran PC incurvé 49\" Samsung Odyssey OLED G9 G91SD (LS49DG912SUXEN) - Dual QHD, 144Hz, 0.03ms, FreeSync (via Paypal)",
-   "price": "556,65€",
-   "merchant": "Samsung",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/CiPRQ/3471216_1/re/300x300/qt/60/3471216_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/the-corner-ecran-pc-incurve-49-samsung-odyssey-oled-g9-g91sd-ls49dg912suxen-dual-qhd-144hz-003ms-freesync-via-paypal-3471216",
-   "date": "2026-11-27T02:53:54.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471215",
-   "title": "[The Corner] Écran PC 32\" Samsung Odyssey OLED G7 G73SH - 4K 165Hz / 1080p 330Hz (Dual Mode), 0.03ms, True Black 400 (via paypal)",
-   "price": "476,56€",
-   "merchant": "Samsung",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/fRYUs/3471215_1/re/300x300/qt/60/3471215_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/the-corner-ecran-pc-32-samsung-odyssey-oled-g7-g73sh-4k-165hz-1080p-330hz-dual-mode-003ms-true-black-400-via-paypal-3471215",
-   "date": "2026-11-27T02:53:22.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471214",
-   "title": "Passerelle multimédia AMAZON Fire TV stick HD (2026)",
-   "price": "23,99€",
-   "merchant": "Boulanger",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/a6x03/3471214_1/re/300x300/qt/60/3471214_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/passerelle-multimedia-amazon-fire-tv-stick-hd-2026-3471214",
-   "date": "2026-11-27T02:46:58.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471212",
-   "title": "50% en bon d’achat sur les rayons surgelés, fromages,desserts et café/thé",
-   "merchant": "Carrefour",
-   "category": "Épicerie & Courses",
-   "image": "https://static-pepper.dealabs.com/threads/raw/wzaNc/3471212_1/re/300x300/qt/60/3471212_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/50-en-bon-dachat-sur-les-rayons-surgeles-fromagesdesserts-et-cafethe-3471212",
-   "date": "2026-11-27T02:14:45.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471211",
-   "title": "Traceur Bluetooth UGREEN FineTrack Slim – Compatible Apple Localiser (iOS), recharge sans fil, format carte ultra-fin, IP68 (Vendeur Ugreen)",
-   "price": "16,23€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/29aV3/3471211_1/re/300x300/qt/60/3471211_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/traceur-bluetooth-ugreen-finetrack-slim-compatible-apple-localiser-ios-recharge-sans-fil-format-carte-ultra-fin-ip68-vendeur-ugreen-3471211",
-   "date": "2026-11-27T02:13:11.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471210",
-   "title": "40 crédits offerts sur le photobooth Pixiclic",
-   "category": "Services",
-   "image": "https://static-pepper.dealabs.com/threads/raw/7JrhU/3471210_1/re/300x300/qt/60/3471210_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/40-credits-offerts-sur-le-photobooth-pixiclic-3471210",
-   "date": "2026-11-27T02:11:20.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471209",
-   "title": "[UNIDAYS] PC Portable Omen 16' - Ryzen AI 7 350, RTX 5070, 24go Ram, SSD 1to",
-   "price": "1 709,05€",
-   "merchant": "HP",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/QdTqG/3471209_1/re/300x300/qt/60/3471209_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/unidays-pc-portable-omen-16-3471209",
-   "date": "2026-11-27T02:05:11.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471208",
-   "title": "Lot de 2 cartes traceurs Bluetooth UGREEN FineTrack Slim – Apple Localiser (iOS), autonomie 7 ans, 100 dB",
-   "price": "16,99€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/KDCNd/3471208_1/re/300x300/qt/60/3471208_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-2-cartes-traceurs-bluetooth-ugreen-finetrack-slim-apple-localiser-ios-autonomie-7-ans-100-db-3471208",
-   "date": "2026-11-27T02:03:18.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471207",
-   "title": "Religion Inc. 2 gratuit sur Android (Dématérialisé - Play Store)",
-   "merchant": "Google Play",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/39XGG/3471207_1/re/300x300/qt/60/3471207_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/religion-inc-2-gratuit-sur-android-dematerialise-play-store-3471207",
-   "date": "2026-11-27T02:00:07.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471205",
-   "title": "2026 Maillot rugby France 120 ans du Crunch Adidas 2026",
-   "price": "64,99€",
-   "merchant": "RugbyShop",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/O8o9G/3471205_1/re/300x300/qt/60/3471205_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/2026-maillot-rugby-france-120-ans-du-crunch-adidas-2026-3471205",
-   "date": "2026-11-27T01:52:49.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471204",
-   "title": "LEGO Star Wars L’attaque de l’AT-RT 75444",
-   "price": "23,09€",
-   "merchant": "Amazon",
-   "category": "Famille & Enfants",
-   "image": "https://static-pepper.dealabs.com/threads/raw/p4U1n/3471204_1/re/300x300/qt/60/3471204_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/lego-star-wars-lattaque-de-lat-rt-75444-3471204",
-   "date": "2026-11-27T01:51:52.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471203",
-   "title": "Traceur Bluetooth UGREEN FineTrack DUO 2 – Compatible Android et iOS, IP68, 110 dB, Design Football (Noir) (PRIME)",
-   "price": "8,99€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/4niAE/3471203_1/re/300x300/qt/60/3471203_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/traceur-bluetooth-ugreen-finetrack-duo-2-compatible-android-et-ios-ip68-110-db-design-football-noir-3471203",
-   "date": "2026-11-27T01:47:11.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471201",
-   "title": "Pour l'achat d'un menu, profitez de votre place de cinéma Pathé à seulement 7,90 €, ou 11,90 € en IMAX ou 4DX ! [Reims - Witry]",
-   "price": "11,90€",
-   "merchant": "Burger King",
-   "category": "Services",
-   "image": "https://static-pepper.dealabs.com/threads/raw/xU2Nw/3471201_1/re/300x300/qt/60/3471201_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pour-lachat-dun-menu-profitez-de-votre-place-de-cinema-pathe-a-seulement-790-eur-ou-1190-eur-en-imax-ou-4dx-reims-witry-3471201",
-   "date": "2026-11-27T01:42:00.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471199",
-   "title": "Mini PC IA Olares One - Ultra 9 275HX, RTX 5090 Mobile 24 Go, 96 Go DDR5, SSD 2 To (via lien vidéo)",
-   "price": "4 090,95€",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tDX6m/3471199_1/re/300x300/qt/60/3471199_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/mini-pc-ia-olares-one-ultra-9-275hx-rtx-5090-mobile-24-go-96-go-ddr5-ssd-2-to-via-lien-video-3471199",
-   "date": "2026-11-27T01:33:43.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471198",
-   "title": "Emby Premiere (CyberWeek)",
-   "price": "99€",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tObkE/3471198_1/re/300x300/qt/60/3471198_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/emby-premiere-cyberweek-3471198",
-   "date": "2026-11-27T01:33:31.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471197",
-   "title": "Sneakers homme Air Max LTD 3 Blanc et bleu Taille 40 et 44",
-   "price": "79,99€",
-   "merchant": "Intersport",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/JGz2S/3471197_1/re/300x300/qt/60/3471197_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/sneakers-homme-air-max-ltd-3-blanc-et-bleu-taille-40-et-44-3471197",
-   "date": "2026-11-27T01:29:51.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471196",
-   "title": "Tapis roulant RamyPocket - Inclinaison 9%, 120KG max, Ecran LED",
-   "price": "60,93€",
-   "merchant": "AliExpress",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/bdxvY/3471196_1/re/300x300/qt/60/3471196_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/tapis-roulant-ramypocket-inclinaison-9-120kg-max-ecran-led-3471196",
-   "date": "2026-11-27T01:28:05.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471195",
-   "title": "Pack Feya's Swamp avec Stickers",
-   "price": "33,88€",
-   "merchant": "Esprit Jeu",
-   "category": "Famille & Enfants",
-   "image": "https://static-pepper.dealabs.com/threads/raw/60jzN/3471195_1/re/300x300/qt/60/3471195_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pack-feyas-swamp-avec-stickers-3471195",
-   "date": "2026-11-27T01:25:53.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471194",
-   "title": "Smartphone Samsung Galaxy A57 5G 256go AI ( version UE ) Paiement PayPal (Lire description)",
-   "price": "252,81€",
-   "merchant": "AliExpress",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/FQ6lV/3471194_1/re/300x300/qt/60/3471194_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/smartphone-samsung-galaxy-a57-5g-256go-ai-version-ue-paiement-paypal-3471194",
-   "date": "2026-11-27T01:23:51.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471193",
-   "title": "Capteur de Puissance Vélo Geoid Crankarm PM500 - Araignée Shimano 110BCD, 4 Boulons, Axe 24mm",
-   "price": "93,99€",
-   "merchant": "AliExpress",
-   "category": "Jardin & Bricolage",
-   "image": "https://static-pepper.dealabs.com/threads/raw/uoMzd/3471193_1/re/300x300/qt/60/3471193_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/capteur-de-puissance-velo-geoid-crankarm-pm500-araignee-shimano-110bcd-4-boulons-axe-24mm-3471193",
-   "date": "2026-11-27T01:19:59.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471192",
-   "title": "Remise 20% sur tout les jouets Cactus",
-   "category": "Famille & Enfants",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tYY0Y/3471192_1/re/300x300/qt/60/3471192_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/remise-20-sur-tout-les-jouets-cactus-3471192",
-   "date": "2026-11-27T01:14:38.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471191",
-   "title": "Aspirateur laveur Tineco S6 One Stretch Lite",
-   "price": "131,84€",
-   "merchant": "AliExpress",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/ZANEE/3471191_1/re/300x300/qt/60/3471191_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/aspirateur-laveur-tineco-s6-one-stretch-lite-3471191",
-   "date": "2026-11-27T01:14:29.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471189",
-   "title": "Lot de 6 boxers homme Freegun en coton stretch – Noir, tailles S à XXL (3,58 € l’unité)",
-   "price": "21,50€",
-   "merchant": "Amazon",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/R7G2w/3471189_1/re/300x300/qt/60/3471189_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-6-boxers-homme-freegun-en-coton-stretch-noir-tailles-s-a-xxl-358-eur-lunite-3471189",
-   "date": "2026-11-27T01:11:25.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471188",
-   "title": "Processeur AMD 9800X3D (33€ via PayPal)",
-   "price": "273,94€",
-   "merchant": "AliExpress",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/cxEys/3471188_1/re/300x300/qt/60/3471188_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/processeur-amd-9800x3d-3471188",
-   "date": "2026-11-27T01:11:05.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471187",
-   "title": "iScooter W12, trottinette électrique double moteur 3000 W, batterie 52 V 25 Ah, pneus 11 pouces",
-   "price": "575,15€",
-   "merchant": "AliExpress",
-   "category": "Sports & Plein air",
-   "image": "https://static-pepper.dealabs.com/threads/raw/7oCTZ/3471187_1/re/300x300/qt/60/3471187_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/iscooter-w12-trottinette-electrique-double-moteur-3000-w-batterie-52-v-25-ah-pneus-11-pouces-3471187",
-   "date": "2026-11-27T01:11:00.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3471186",
-   "title": "Smartphone 6,83’’ Redmi Note 17 Pro Xiaomi - Noir, 6GB+256GB, AMOLED, Gen4 (Paiement avec Paypal)",
-   "price": "209,70€",
-   "merchant": "AliExpress",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/BWEuE/3471186_1/re/300x300/qt/60/3471186_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/smartphone-683-redmi-note-17-pro-xiaomi-noir-6gb256gb-amoled-gen4-paiement-avec-paypal-3471186",
-   "date": "2026-11-27T01:08:56.000Z",
-   "fresh": true
   },
   {
    "id": "3471184",
@@ -3886,17 +4174,6 @@
    "date": "2026-11-26T23:47:38.000Z",
    "hotDate": "2026-11-27T01:46:31.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3471118",
-   "title": "Casque sans fil Sony WH-1000XM4C",
-   "temp": 167,
-   "price": "179,99€",
-   "merchant": "Boulanger",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Ar2of/3471118_1/re/300x300/qt/60/3471118_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/casque-sony-wh-1000xm4c-3471118",
-   "hotDate": "2026-11-27T11:09:55.000Z"
   },
   {
    "id": "3471113",
@@ -3957,28 +4234,6 @@
    "hotDate": "2026-11-28T01:43:38.000Z"
   },
   {
-   "id": "3471011",
-   "title": "[The Corner] Écran PC incurvé 49\" Samsung Odyssey G9 G91F (LS49FG910EUXEN) - Dual QHD, 144Hz, 0.03ms, FreeSync (via Paypal)",
-   "price": "459,15€",
-   "merchant": "Samsung",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/HdGGA/3471011_1/re/300x300/qt/60/3471011_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/the-corner-ecran-pc-incurve-49-samsung-odyssey-oled-g9-g91f-ls49fg910euxen-dual-qhd-144hz-003ms-freesync-via-paypal-3471011",
-   "date": "2026-11-27T02:05:34.000Z",
-   "fresh": true
-  },
-  {
-   "id": "3470999",
-   "title": "Climatiseur Mobile Réversible avec pompe à chaleur Medek Medclimw12 - 12000 BTU, 3 500 W, chauffage 2 700 W, Wi-Fi, 54 dB(A)",
-   "temp": 113,
-   "price": "249,99€",
-   "merchant": "Carrefour",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/fsy2o/3470999_1/re/300x300/qt/60/3470999_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/climatiseur-mobile-reversible-medek-medclimw12-12-000-btu-3-500-w-chauffage-2-700-w-wi-fi-54-dba-3470999",
-   "hotDate": "2026-11-27T01:31:20.000Z"
-  },
-  {
    "id": "3470989",
    "title": "DRAGON QUEST I & II HD-2D REMAKE sur PS5",
    "temp": 120,
@@ -4035,17 +4290,6 @@
    "hotDate": "2026-11-27T12:03:25.000Z"
   },
   {
-   "id": "3470925",
-   "title": "Kingdom Come: Deliverance Royal Edition sur PS5",
-   "temp": 119,
-   "price": "13,10€",
-   "merchant": "Amazon.de",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/z3GKd/3470925_1/re/300x300/qt/60/3470925_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-royal-edition-sur-ps5-3470925",
-   "hotDate": "2026-11-27T01:48:03.000Z"
-  },
-  {
    "id": "3470921",
    "title": "Mémoire Lexar SODIMM DDR4 RAM 8 Go 3200 MHz (Frontaliers Belgique)",
    "temp": 125,
@@ -4068,37 +4312,15 @@
    "hotDate": "2026-11-28T10:36:38.000Z"
   },
   {
-   "id": "3470886",
-   "title": "Coffret Blu-Ray Goldorak - Partie 1",
-   "temp": 133,
-   "price": "10,95€",
-   "merchant": "Anime-Store",
+   "id": "3470833",
+   "title": "Coffret Blu-Ray 4K Harry Potter - Coffret Intégrale 8 Films (4K Ultra-HD + Blu-Ray)",
+   "temp": 125,
+   "price": "89,61€",
+   "merchant": "Amazon",
    "category": "Culture & Divertissement",
-   "image": "https://static-pepper.dealabs.com/threads/raw/99dyO/3470886_1/re/300x300/qt/60/3470886_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/goldorak-partie-1-coffret-blu-ray-3470886",
-   "hotDate": "2026-11-27T11:05:32.000Z"
-  },
-  {
-   "id": "3470854",
-   "title": "Pistolet de soudage pour plastique Parkside",
-   "temp": 112,
-   "price": "9,99€",
-   "merchant": "Lidl",
-   "category": "Jardin & Bricolage",
-   "image": "https://static-pepper.dealabs.com/threads/raw/PxTbj/3470854_1/re/300x300/qt/60/3470854_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pistolet-de-soudage-pour-plastique-parkside-3470854",
-   "hotDate": "2026-11-27T01:36:35.000Z"
-  },
-  {
-   "id": "3470846",
-   "title": "[Macif] Barre de Son Samsung Q990H (via bonus reprise de 50€)",
-   "temp": 108,
-   "price": "663,45€",
-   "merchant": "Samsung",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/cxchv/3470846_1/re/300x300/qt/60/3470846_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/macif-samsung-q990h-via-reprise-3470846",
-   "hotDate": "2026-11-27T02:13:16.000Z"
+   "image": "https://static-pepper.dealabs.com/threads/raw/xtRvf/3470833_1/re/300x300/qt/60/3470833_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/harry-potter-coffret-integrale-8-films-4k-ultra-hd-blu-ray-3470833",
+   "hotDate": "2026-11-28T23:28:16.000Z"
   },
   {
    "id": "3470811",
@@ -4229,17 +4451,6 @@
    "link": "https://www.dealabs.com/bons-plans/smartphone-67-samsung-galaxy-s26-fe-ai-128-go-vert-deau-via-odr-de-100eur-3470614",
    "date": "2026-11-26T17:41:18.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3470602",
-   "title": "Lot de 4 panneaux acoustiques muraux Tectake 120 x 60 x 1,1 cm - Plusieurs Coloris (Vendeur TecTake/Made4Home)",
-   "temp": 141,
-   "price": "49,99€",
-   "merchant": "Cdiscount",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Zj4rV/3470602_1/re/300x300/qt/60/3470602_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-4-panneaux-acoustiques-muraux-tectake-120-x-60-x-11-cm-plusieurs-coloris-vendeur-tectakemade4home-3470602",
-   "hotDate": "2026-11-27T11:30:50.000Z"
   },
   {
    "id": "3470597",
@@ -4448,6 +4659,17 @@
    "wasTop": true
   },
   {
+   "id": "3470197",
+   "title": "Baskets Nike air Jordan 3 rétro Laser - tailles du 40,5 au 48,5",
+   "temp": 109,
+   "price": "129,74€",
+   "merchant": "BSTN",
+   "category": "Mode & Accessoires",
+   "image": "https://static-pepper.dealabs.com/threads/raw/l4b0L/3470197_1/re/300x300/qt/60/3470197_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-laser-tailles-du-405-au-485-3470197",
+   "hotDate": "2026-11-29T00:01:58.000Z"
+  },
+  {
    "id": "3470181",
    "title": "Mémoire RAM Juhor 32Go DDR5 (2X16) 6000Mhz cl38 (352,26€ via Paypal)",
    "temp": 619,
@@ -4505,17 +4727,6 @@
    "date": "2026-11-26T11:07:19.000Z",
    "fresh": true,
    "wasTop": true
-  },
-  {
-   "id": "3469955",
-   "title": "[Club Infinity] TV 65\" Samsung TQ65S95H - 2026, OLED QD, 4K, Smart One Connect, Noir",
-   "temp": 110,
-   "price": "1 579,20€",
-   "merchant": "Boulanger",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/qzFag/3469955_1/re/300x300/qt/60/3469955_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/club-infinity-tv-65-samsung-tq65s95h-2026-oled-qd-4k-smart-one-connect-noir-3469955",
-   "hotDate": "2026-11-27T02:00:11.000Z"
   },
   {
    "id": "3469951",
@@ -4838,17 +5049,6 @@
    "wasTop": true
   },
   {
-   "id": "3469561",
-   "title": "Écouteurs sans fil Huawei FreeBuds SE 3",
-   "temp": 110,
-   "price": "29,89€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/scy7m/3469561_1/re/300x300/qt/60/3469561_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-huawei-freebuds-se-3-3469561",
-   "hotDate": "2026-11-27T11:40:50.000Z"
-  },
-  {
    "id": "3469560",
    "title": "Smartphone 6.83\" Redmi Note 17 Pro 5G - 8+512 Go, Bleu ou noir, Batterie 8340 mAh (via ODR 70€)",
    "temp": 745,
@@ -4934,27 +5134,6 @@
    "date": "2026-11-25T17:56:31.000Z",
    "hotDate": "2026-11-25T18:15:29.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3469262",
-   "title": "Black Friday : de 3000€ à 12500€ de réduction sur une sélection de voitures Ford",
-   "temp": 117,
-   "merchant": "Ford",
-   "category": "Auto-Moto",
-   "image": "https://static-pepper.dealabs.com/threads/raw/f2S0p/3469262_1/re/300x300/qt/60/3469262_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/remise-black-friday-ford-3469262",
-   "hotDate": "2026-11-27T11:30:30.000Z"
-  },
-  {
-   "id": "3469254",
-   "title": "The Legend of Zelda : Tears of the Kingdom sur Nintendo Switch 2 Edition",
-   "temp": 121,
-   "price": "58,95€",
-   "merchant": "Amazon",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/IDwqt/3469254_1/re/300x300/qt/60/3469254_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-3469254",
-   "hotDate": "2026-11-27T11:24:55.000Z"
   },
   {
    "id": "3469214",
@@ -5104,26 +5283,26 @@
    "wasTop": true
   },
   {
-   "id": "3469018",
-   "title": "[Via PayPal] Caméra de Vlog DJI Osmo Pocket 4 - Capteur CMOS 1\", 4K/240 ips, Stabilisation sur 3 axes, ActiveTrack",
-   "temp": 128,
-   "price": "300,20€",
+   "id": "3468975",
+   "title": "Processeur AMD Ryzen 5 9600X - 6 cœurs, 12 threads, boost 5.4GHz, AM5, 65W, iGPU, sans ventirad",
+   "temp": 145,
+   "price": "122,93€",
    "merchant": "AliExpress",
    "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/ZVceu/3469018_1/re/300x300/qt/60/3469018_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/via-paypal-camera-de-vlog-dji-osmo-pocket-4-capteur-cmos-1-4k240-ips-stabilisation-sur-3-axes-activetrack-3469018",
-   "hotDate": "2026-11-27T11:35:48.000Z"
+   "image": "https://static-pepper.dealabs.com/threads/raw/hXYB2/3468975_1/re/300x300/qt/60/3468975_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-5-9600x-6-coeurs-12-threads-boost-54ghz-am5-65w-igpu-sans-ventirad-3468975",
+   "hotDate": "2026-11-28T22:52:14.000Z"
   },
   {
-   "id": "3469006",
-   "title": "[Via Paypal] Tablette Xiaomi Pad 7 - 8/256Go, 11.2\" 3.2K 144Hz, Snapdragon 7+ Gen 3, 8850mAh, Wi-Fi",
-   "temp": 120,
-   "price": "196,29€",
+   "id": "3468973",
+   "title": "Processeur AMD Ryzen 7 7700 - 8 cœurs, 16 threads, 4.5GHz, 32Mo L3, AM5, DDR5, sans ventirad",
+   "temp": 134,
+   "price": "126,27€",
    "merchant": "AliExpress",
    "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/SUbT9/3469006_1/re/300x300/qt/60/3469006_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/via-paypal-tablette-xiaomi-pad-7-8256go-112-32k-144hz-snapdragon-7-gen-3-8850mah-wi-fi-3469006",
-   "hotDate": "2026-11-27T02:36:54.000Z"
+   "image": "https://static-pepper.dealabs.com/threads/raw/Q88Wk/3468973_1/re/300x300/qt/60/3468973_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/processeur-amd-ryzen-7-7700-8-coeurs-16-threads-45ghz-32mo-l3-am5-ddr5-sans-ventirad-3468973",
+   "hotDate": "2026-11-28T22:52:25.000Z"
   },
   {
    "id": "3468958",
@@ -5771,7 +5950,6 @@
    "link": "https://www.dealabs.com/bons-plans/tv-oled-lg-55c6-2026-55-139-cm-4k-ultra-hd-experience-gaming-120hz-smart-tv-3467835",
    "date": "2026-11-27T20:30:40.000Z",
    "hotDate": "2026-11-27T21:12:13.000Z",
-   "top": 30,
    "wasTop": true
   },
   {
@@ -6613,6 +6791,16 @@
    "wasTop": true
   },
   {
+   "id": "3466273",
+   "title": "[Ulys] TV 55\" Samsung The Frame 2026 - 4K QLED (via Paypal)",
+   "temp": 115,
+   "price": "671,15€",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/KRSyz/3466273_1/re/300x300/qt/60/3466273_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/ulys-tv-55-samsung-the-frame-4k-qled-2026-via-paypal-3466273",
+   "hotDate": "2026-11-29T00:19:06.000Z"
+  },
+  {
    "id": "3466238",
    "title": "Protéine Whey HSN Evowhey 2.0 - 2 kg",
    "temp": 616,
@@ -7422,83 +7610,6 @@
    "wasTop": true
   },
   {
-   "id": "3464903",
-   "title": "Coffret Blu-Ray - X-Men - 10 films",
-   "temp": 318,
-   "price": "28,24€",
-   "merchant": "Amazon",
-   "category": "Culture & Divertissement",
-   "image": "https://static-pepper.dealabs.com/threads/raw/69Whu/3464903_1/re/300x300/qt/60/3464903_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/coffret-blu-ray-x-men-10-films-3464903",
-   "date": "2026-11-22T00:32:15.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464888",
-   "title": "PC de bureau Apple Mac Mini avec Puce Apple M6 - 16 Go, 256 Go Argent",
-   "temp": 470,
-   "price": "842,02€",
-   "merchant": "Amazon.de",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/YQyOr/3464888_1/re/300x300/qt/60/3464888_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pc-de-bureau-apple-mac-mini-avec-puce-apple-m6-16-go-256-go-argent-3464888",
-   "date": "2026-11-21T23:57:57.000Z",
-   "fresh": true,
-   "wasTop": true
-  },
-  {
-   "id": "3464871",
-   "title": "Enceinte connectée Amazon Echo Dot Max",
-   "temp": 616,
-   "price": "54,99€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Zodyh/3464871_1/re/300x300/qt/60/3464871_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/amazon-echo-dot-max-3464871",
-   "date": "2026-11-21T23:34:09.000Z",
-   "fresh": true,
-   "wasTop": true
-  },
-  {
-   "id": "3464869",
-   "title": "Casque sans fil Logitech G PRO X 2 Lightspeed - Blanc, Transducteurs Graphène 50 mm, Jusqu'à 50h d'autonomie (PC/PS5/Switch)",
-   "temp": 623,
-   "price": "109,99€",
-   "merchant": "Amazon",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/dUVS3/3464869_1/re/300x300/qt/60/3464869_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/casque-sans-fil-logitech-g-pro-x-2-lightspeed-blanc-transducteurs-graphene-50-mm-jusqua-50h-dautonomie-pcps5switch-3464869",
-   "date": "2026-11-21T23:31:04.000Z",
-   "fresh": true,
-   "wasTop": true
-  },
-  {
-   "id": "3464866",
-   "title": "Chaussures homme Nike Court Vision Mid",
-   "temp": 375,
-   "price": "53,99€",
-   "merchant": "Nike",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/j43Z8/3464866_1/re/300x300/qt/60/3464866_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/nike-court-vision-mid-3464866",
-   "date": "2026-11-21T23:24:13.000Z",
-   "fresh": true,
-   "wasTop": true
-  },
-  {
-   "id": "3464861",
-   "title": "Spatule Maryse De Buyer - 25 cm, +260°C",
-   "temp": 511,
-   "price": "10,93€",
-   "merchant": "Amazon",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/RnJ7J/3464861_1/re/300x300/qt/60/3464861_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/de-buyer-spatule-maryse-a-haute-temperature-260c-longueur-25-cm-3464861",
-   "date": "2026-11-21T23:16:49.000Z",
-   "fresh": true,
-   "wasTop": true
-  },
-  {
    "id": "3464860",
    "title": "Ecouteurs sans fil Apple Airpods Pro 3",
    "temp": 3855,
@@ -7509,104 +7620,6 @@
    "link": "https://www.dealabs.com/bons-plans/airpods-pro-3-3464860",
    "date": "2026-11-21T23:13:46.000Z",
    "hotDate": "2026-11-21T23:41:16.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464850",
-   "title": "Plaque pâtissière De Buyer en aluminium perforée aux bords pincés 40 x 30 cm",
-   "temp": 730,
-   "price": "10,67€",
-   "merchant": "Amazon",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/aMAZZ/3464850_1/re/300x300/qt/60/3464850_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/de-buyer-plaque-patissiere-en-aluminium-perforee-aux-bords-pinces-40-x-30-cm-3464850",
-   "date": "2026-11-21T23:12:33.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464840",
-   "title": "Battlefield 6 Édition Standard PS5",
-   "temp": 393,
-   "price": "25,31€",
-   "merchant": "Amazon",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Bsjvx/3464840_1/re/300x300/qt/60/3464840_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/battlefield-6-edition-standard-ps5-3464840",
-   "date": "2026-11-21T22:42:43.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464828",
-   "title": "Ceinture Jack & Jones",
-   "temp": 386,
-   "price": "10,49€",
-   "merchant": "Amazon",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/dB4lx/3464828_1/re/300x300/qt/60/3464828_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/ceinture-jack-jones-3464828",
-   "date": "2026-11-21T22:16:59.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464827",
-   "title": "Shampouineuse Bissell SpotClean ProHeat, 330W (Occasion : État acceptable, Excellent état : 57,07€)",
-   "temp": 434,
-   "price": "46,48€",
-   "merchant": "Amazon",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/cGifm/3464827_1/re/300x300/qt/60/3464827_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/reconditionne-shampouineuse-bissell-spotclean-proheat-330w-etat-acceptable-excellent-etat-5707eur-3464827",
-   "date": "2026-11-21T22:10:55.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464809",
-   "title": "PC 16\" Gigabyte Aorus 165 Hz - i5-13420H, RTX 5060, 16 Go RAM, 512 Go SSD",
-   "temp": 389,
-   "price": "999€",
-   "merchant": "Boulanger",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/UcIMd/3464809_1/re/300x300/qt/60/3464809_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pc-gamer-gigabyte-aorus-16-165-hz-i5-13420h-rtx-5060-16-go-ram-ddr5-512-go-ssd-3464809",
-   "date": "2026-11-21T21:42:28.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464799",
-   "title": "[Club+] Casque Bluetooth Sony WH-1000XM6 - Différents coloris disponibles (+5.40€ cagnottés)",
-   "temp": 980,
-   "price": "269,99€",
-   "merchant": "Boulanger",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/9OQN0/3464799_1/re/300x300/qt/60/3464799_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/club-casque-bluetooth-sony-wh-1000xm6-differents-coloris-disponibles-540eur-cagnottes-3464799",
-   "date": "2026-11-21T21:19:48.000Z",
-   "hotDate": "2026-11-21T22:27:58.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464798",
-   "title": "PC Portable 13.6\" Apple MacBook Air - Puce M5, 16 Go RAM, 512 Go, coloris Ciel, Minuit, Lumière Stellaire (via remise au panier)",
-   "temp": 686,
-   "price": "1099€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/aez39/3464798_1/re/300x300/qt/60/3464798_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/apple-macbook-air-13-pouces-m5-16-go-ssd-512-go-bleu-ciel-3464798",
-   "date": "2026-11-21T21:13:50.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3464794",
-   "title": "Chaussures Reebok Club C 85",
-   "temp": 1498,
-   "price": "29,97€",
-   "merchant": "Amazon",
-   "category": "Mode & Accessoires",
-   "image": "https://static-pepper.dealabs.com/threads/raw/kIFeq/3464794_1/re/300x300/qt/60/3464794_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/reebok-club-c-85-3464794",
-   "date": "2026-11-21T21:06:14.000Z",
-   "hotDate": "2026-11-21T22:13:56.000Z",
    "wasTop": true
   },
   {
@@ -7711,31 +7724,6 @@
    "wasTop": true
   },
   {
-   "id": "3463423",
-   "title": "Gel douche Bulldog 500ml - Citron et Bergamote",
-   "temp": 1700,
-   "price": "3€",
-   "merchant": "Amazon",
-   "category": "Santé & Cosmétiques",
-   "image": "https://static-pepper.dealabs.com/threads/raw/1zCrt/3463423_1/re/300x300/qt/60/3463423_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/gel-douche-bulldog-500ml-citron-et-bergamote-3463423",
-   "date": "2026-11-20T14:40:01.000Z",
-   "hotDate": "2026-11-20T16:05:11.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3463200",
-   "title": "PC portable 13\" Apple MacBook Neo (2026) - Puce A18 Pro, 8 Go RAM, 256 Go SSD, ( Coloris au choix - via 119,85€ fidélité) - 512 Go à 719,2€",
-   "temp": 726,
-   "price": "679,15€",
-   "merchant": "E.Leclerc",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Wfcm5/3463200_1/re/300x300/qt/60/3463200_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pc-portable-13-apple-macbook-neo-2026-puce-a18-pro-8-go-ram-256-go-ssd-azerty-coloris-au-choix-via-11985eur-fidelite-3463200",
-   "date": "2026-11-21T23:00:02.000Z",
-   "wasTop": true
-  },
-  {
    "id": "3463167",
    "title": "15% à 25% de remise fidélité sur une sélection de produits Apple (Macbook, iPad, Airpods Max, ...)",
    "temp": 2731,
@@ -7745,19 +7733,6 @@
    "link": "https://www.dealabs.com/bons-plans/15-a-25-de-remise-fidelite-sur-une-selection-de-produits-apple-macbook-ipad-airpods-max-ex-3463167",
    "date": "2026-11-21T23:00:01.000Z",
    "hotDate": "2026-11-22T01:11:32.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3462994",
-   "title": "PC Portable 13.6\" Apple MacBook Air - Puce M5, RAM 16 Go, SSD 512 Go, WiFi 7, Plusieurs coloris (Via 179.85€ cagnottés)",
-   "temp": 1708,
-   "price": "1019,15€",
-   "merchant": "E.Leclerc",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/mhMs2/3462994_1/re/300x300/qt/60/3462994_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/pc-portable-136-apple-macbook-air-puce-m5-ram-16-go-ssd-512-go-wifi-7-plusieurs-coloris-via-17985eur-cagnottes-3462994",
-   "date": "2026-11-21T23:00:00.000Z",
-   "hotDate": "2026-11-22T00:01:01.000Z",
    "wasTop": true
   },
   {
@@ -7796,42 +7771,6 @@
    "link": "https://www.dealabs.com/bons-plans/lot-de-4-gilets-de-securite-reflechissants-pour-poulets-canards-et-oies-3462501",
    "date": "2026-11-19T20:41:04.000Z",
    "hotDate": "2026-11-20T01:02:40.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3462322",
-   "title": "Abonnement Coyote Premium 1 an",
-   "temp": 130,
-   "price": "89€",
-   "merchant": "Coyote",
-   "category": "Auto-Moto",
-   "image": "https://static-pepper.dealabs.com/threads/raw/YrzhT/3462322_1/re/300x300/qt/60/3462322_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/coyote-premium-1-an-en-promotion-a-89e-au-lieu-de-14999-valable-jusquau-0212-3462322",
-   "hotDate": "2026-11-27T11:21:32.000Z"
-  },
-  {
-   "id": "3462282",
-   "title": "Console Nintendo Switch 2 + Jeu Mario Kart World (Via 93.80€ en bon d'achat + 40€ sur la carte) - La Chapelle Basse Mer (44)",
-   "temp": 1680,
-   "price": "335,2€",
-   "merchant": "Magasins U",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/sFDOy/3462282_1/re/300x300/qt/60/3462282_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/console-nintendo-switch-2-jeu-mario-kart-wolrd-via-8380eur-en-bon-dachat-40eur-sur-la-carte-la-chapelle-basse-mer-44-3462282",
-   "date": "2026-11-19T17:48:30.000Z",
-   "hotDate": "2026-11-19T18:03:43.000Z",
-   "wasTop": true
-  },
-  {
-   "id": "3462278",
-   "title": "Veste de sécurité pour poule",
-   "temp": 1702,
-   "price": "4,99€",
-   "merchant": "Zoomalia",
-   "category": "Maison & Habitat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/rEDpJ/3462278_1/re/300x300/qt/60/3462278_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/veste-de-securite-pour-poule-3462278",
-   "date": "2026-11-19T17:42:52.000Z",
    "wasTop": true
   },
   {
@@ -7959,17 +7898,6 @@
    "wasTop": true
   },
   {
-   "id": "3459225",
-   "title": "Ecouteurs Sans Fil Sennheiser Momentum True Wireless 4 - 30h d'autonomie, Bluetooth 5.4, ANC adaptative, Noir Cuivre",
-   "temp": 119,
-   "price": "149,99€",
-   "merchant": "Amazon",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/rgFq4/3459225_1/re/300x300/qt/60/3459225_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sennheiser-momentum-true-wireless-4-30h-dautonomie-bluetooth-54-anc-adaptative-noir-cuivre-3459225",
-   "hotDate": "2026-11-27T11:21:28.000Z"
-  },
-  {
    "id": "3459189",
    "title": "Thème Vice City Gratuit pour Discord (PC et mobile) | jusqu'au 13 décembre",
    "temp": 7922,
@@ -8091,7 +8019,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/EaxMy/3457368_1/re/300x300/qt/60/3457368_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/manette-playstation-dualsense-via-reprise-manette-playstation-dualsense-3457368",
    "date": "2026-11-16T10:02:42.000Z",
-   "topAll": 29,
    "wasTop": true
   },
   {
@@ -8305,7 +8232,6 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/hQ2fJ/3453287_1/re/300x300/qt/60/3453287_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/abonnes-pro-max-ultra-team-reinitialisation-complete-gratuite-des-limites-claude-session-5-h-hebdo-tous-modeles-3453287",
    "date": "2026-11-12T14:48:10.000Z",
-   "topAll": 10,
    "wasTop": true
   },
   {
@@ -8330,18 +8256,6 @@
    "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-mario-kart-8-deluxe-via-40eur-sur-carte-de-fidelite-3452984",
    "date": "2026-11-12T09:56:07.000Z",
    "wasTop": true
-  },
-  {
-   "id": "3452962",
-   "title": "[Non abonnés Amazon Prime - Sous Conditions d'éligibilité] 3 Mois d'Abonnement à Amazon Prime",
-   "temp": 10373,
-   "price": "3,99€",
-   "merchant": "Amazon",
-   "category": "Services",
-   "image": "https://static-pepper.dealabs.com/threads/raw/H1qQ1/3452962_1/re/300x300/qt/60/3452962_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/3-mois-d-amazon-prime-pour-399-euros-3452962",
-   "date": "2026-11-12T10:48:12.000Z",
-   "topAll": 26
   },
   {
    "id": "3452321",
@@ -8513,13 +8427,14 @@
   {
    "id": "3449570",
    "title": "Carte Fnac+ pendant 3 ans (renouvellement ou nouvel adhérent)",
-   "temp": 12652,
+   "temp": 12717,
    "price": "7,99€",
    "merchant": "Fnac",
    "category": "Services",
    "image": "https://static-pepper.dealabs.com/threads/raw/6sr3e/3449570_1/re/300x300/qt/60/3449570_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/carte-fnac-pendant-3-ans-renouvellement-ou-nouvel-adherent-3449570",
    "date": "2026-11-09T08:00:34.000Z",
+   "topAll": 13,
    "wasTop": true
   },
   {
@@ -8578,6 +8493,18 @@
    "link": "https://www.dealabs.com/bons-plans/the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-3446883",
    "date": "2026-11-05T10:16:46.000Z",
    "wasTop": true
+  },
+  {
+   "id": "3445885",
+   "title": "[Nouveaux Adhérents] Carte Fnac+ 3 Ans Jackpot : 19,99€ payés = 30€ crédités sur votre compte fidélité",
+   "temp": 9785,
+   "price": "19,99€",
+   "merchant": "Fnac",
+   "category": "Services",
+   "image": "https://static-pepper.dealabs.com/threads/raw/c1qlS/3445885_1/re/300x300/qt/60/3445885_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/cartes-fnac-3-ans-jackpot-1999eur-payes-30eur-credites-sur-votre-compte-fidelite-3445885",
+   "date": "2026-11-04T08:26:13.000Z",
+   "topAll": 28
   },
   {
    "id": "3445876",
@@ -8694,7 +8621,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/d4TBc/3440807_1/re/300x300/qt/60/3440807_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/livraison-mondial-relay-chez-leboncoin-a-099eur-3440807",
    "date": "2026-10-28T17:37:25.000Z",
-   "topAll": 20
+   "topAll": 22
   },
   {
    "id": "3439706",
@@ -8717,41 +8644,53 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/cvnV1/3439054_1/re/300x300/qt/60/3439054_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/profitez-de-la-carte-fnac-valable-3-ans-et-recevez-30-eur-credites-dans-votre-cagnotte-3439054",
    "date": "2026-10-26T11:02:44.000Z",
-   "topAll": 18
+   "topAll": 20
+  },
+  {
+   "id": "3418918",
+   "title": "[Nouveaux clients] La Boîte Sosh Fibre à 19.99€/mois (pendant 12 mois, puis 24.99€ par mois) + frais de mise service offerts",
+   "temp": 13509,
+   "price": "19,99€",
+   "merchant": "Sosh",
+   "category": "Forfaits mobiles et internet",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Cpl4A/3418918_1/re/300x300/qt/60/3418918_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/nouveaux-clients-la-boite-sosh-fibre-a-1999eurmois-pendant-12-mois-puis-2499eur-par-mois-frais-de-mise-service-offerts-3418918",
+   "date": "2026-09-27T16:23:53.000Z",
+   "topAll": 11
+  },
+  {
+   "id": "3416726",
+   "title": "[Précommande] Console Nintendo Switch - avec Mario Kart 8 Deluxe",
+   "temp": 9503,
+   "price": "199,99€",
+   "merchant": "Nintendo",
+   "category": "Consoles & Jeux vidéo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/OsNo7/3416726_1/re/300x300/qt/60/3416726_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/nintendo-switch-mario-kart-8-deluxe-3416726",
+   "date": "2026-09-21T12:59:56.000Z",
+   "topAll": 29
   },
   {
    "id": "3400330",
    "title": "DLC The Witcher 3: Wild Hunt - Hearts of Stone & Blood and Wine deviennent gratuits sur PC, Xbox, PS et Switch (Dématérialisé)",
-   "temp": 18919,
+   "temp": 18921,
    "merchant": "Steam",
    "category": "Consoles & Jeux vidéo",
    "image": "https://static-pepper.dealabs.com/threads/raw/93XJp/3400330_1/re/300x300/qt/60/3400330_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/proprietaires-the-witcher-3-standard-dlc-heart-of-stone-et-blood-and-wine-deviennent-gratuits-sur-pc-xbox-ps4ps5-3400330",
    "date": "2026-08-25T20:24:22.000Z",
-   "topAll": 7
-  },
-  {
-   "id": "3396340",
-   "title": "[Etudiants] Google AI Pro + 5 To Stockage Cloud + Youtube Premium Lite - 5.49€/mois pendant 4 Ans (21.99€ après les 4 ans)",
-   "temp": 9733,
-   "price": "5,49€",
-   "merchant": "Google Store",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/5nPz2/3396340_1/re/300x300/qt/60/3396340_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/google-ai-pro-5-to-stockage-cloud-youtube-premium-lite-3396340",
-   "date": "2026-08-19T19:55:48.000Z",
-   "topAll": 30
+   "topAll": 6
   },
   {
    "id": "3396332",
    "title": "[Etudiants] Google Gemini AI Plus Gratuit pendant 12 mois avec 400go d'espace de stockage",
-   "temp": 24036,
+   "temp": 24067,
    "merchant": "Google Store",
    "category": "High-Tech",
    "image": "https://static-pepper.dealabs.com/threads/raw/0RBAJ/3396332_1/re/300x300/qt/60/3396332_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/etudiants-google-gemini-ai-pro-gratuit-pendant-12-mois-avec-400go-despace-de-stockage-3396332",
    "date": "2026-08-19T19:36:25.000Z",
-   "topAll": 4
+   "topAll": 3
   },
   {
    "id": "3374263",
@@ -8761,7 +8700,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/Hqn99/3374263_1/re/300x300/qt/60/3374263_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/jeu-100-gagnant-zoo-beauval-ex-25a-50-de-reduction-sur-les-billets-3374263",
    "date": "2026-07-12T17:10:04.000Z",
-   "topAll": 16
+   "topAll": 18
   },
   {
    "id": "3361241",
@@ -8773,19 +8712,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/8JG02/3361241_1/re/300x300/qt/60/3361241_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/cdav-precommande-jeu-grand-theft-auto-vi-gta6-10eur-remise-fidelite-3361241",
    "date": "2026-06-25T07:30:15.000Z",
-   "topAll": 21
-  },
-  {
-   "id": "3360997",
-   "title": "Grand Theft Auto VI (GTA 6) sur PS5 / Xbox Series (Code dans la boite)",
-   "temp": 29621,
-   "price": "60€",
-   "merchant": "E.Leclerc",
-   "category": "Consoles & Jeux vidéo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/a4KBT/3360997_1/re/300x300/qt/60/3360997_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/precommande-grand-theft-auto-vi-sur-ps5-dematerialise-3360997",
-   "date": "2026-06-24T22:21:57.000Z",
-   "topAll": 3
+   "topAll": 23
   },
   {
    "id": "3357481",
@@ -8796,7 +8723,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/Jp17g/3357481_1/re/300x300/qt/60/3357481_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/15eur-offerts-des-60eur-ou-20offerts-des-80eur-3357481",
    "date": "2026-06-22T20:37:40.000Z",
-   "topAll": 23
+   "topAll": 25
   },
   {
    "id": "3340992",
@@ -8808,7 +8735,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/NRENQ/3340992_1/re/300x300/qt/60/3340992_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/nouveaux-clients-la-boite-sosh-fibre-a-1999eurmois-pendant-12-mois-puis-2499eur-par-mois-frais-de-mise-service-offerts-3340992",
    "date": "2026-06-04T07:39:20.000Z",
-   "topAll": 19
+   "topAll": 21
   },
   {
    "id": "3325681",
@@ -8819,7 +8746,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/hInNN/3325681_1/re/300x300/qt/60/3325681_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-gratuit-3325681",
    "date": "2026-04-30T15:14:40.000Z",
-   "topAll": 6
+   "topAll": 5
   },
   {
    "id": "3325675",
@@ -8830,31 +8757,18 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/lfCUS/3325675_1/re/300x300/qt/60/3325675_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/streets-of-rage-4-gratuit-sur-android-et-ios-dematerialise-3325675",
    "date": "2026-04-30T15:19:18.000Z",
-   "topAll": 12
+   "topAll": 14
   },
   {
-   "id": "3251541",
-   "title": "[Clients Red By SFR] Smartphone Google Pixel 10 - 128 Go (Via 100€ d'ODR sur facture & 100€ de Bonus Reprise)",
-   "temp": 10415,
-   "price": "299€",
-   "merchant": "RED by SFR",
-   "category": "High-Tech",
-   "image": "https://static-pepper.dealabs.com/threads/raw/XmPli/3251541_1/re/300x300/qt/60/3251541_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/clients-red-by-sfr-smartphone-google-pixel-10-128-go-via-100eur-dodr-sur-facture-100eur-de-bonus-reprise-3251541",
-   "date": "2026-01-13T07:03:04.000Z",
-   "topAll": 24
-  },
-  {
-   "id": "3227579",
-   "title": "Forfait mobile B&You - Appels, SMS, MMS illimités et 130Go en 5G (+35 Go EU/DOM) - Réseau Bouygues Telecom",
-   "temp": 10408,
-   "price": "8,99€",
-   "merchant": "Bouygues Telecom",
-   "category": "Forfaits mobiles et internet",
-   "image": "https://static-pepper.dealabs.com/threads/raw/QSeOE/3227579_1/re/300x300/qt/60/3227579_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/forfait-mobile-byou-appels-sms-mms-illimites-et-130go-en-5g-35-go-eudom-reseau-bouygues-telecom-3227579",
-   "date": "2025-12-16T17:00:50.000Z",
-   "topAll": 25
+   "id": "3279887",
+   "title": "3 mois GRATUITS de Google AI Pro avec 2 To et Gemini 3 Pro",
+   "temp": 16206,
+   "merchant": "Coursera",
+   "category": "Services",
+   "image": "https://static-pepper.dealabs.com/threads/raw/1Huey/3279887_1/re/300x300/qt/60/3279887_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/3-mois-gratuits-de-google-ai-pro-avec-2-to-et-gemini-3-pro-3279887",
+   "date": "2026-02-20T08:48:47.000Z",
+   "topAll": 9
   },
   {
    "id": "3222707",
@@ -8876,7 +8790,18 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/akWKV/3222218_1/re/300x300/qt/60/3222218_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/dead-cells-gratuit-sur-ios-et-android-3222218",
    "date": "2025-12-11T16:15:09.000Z",
-   "topAll": 9
+   "topAll": 8
+  },
+  {
+   "id": "3216991",
+   "title": "Thème Waze Conduisez avec Bob L'Eponge gratuit (Français - Dématérialisé)",
+   "temp": 15413,
+   "merchant": "Waze",
+   "category": "Services",
+   "image": "https://static-pepper.dealabs.com/threads/raw/iKYRI/3216991_1/re/300x300/qt/60/3216991_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/theme-waze-conduisez-avec-bob-leponge-3216991",
+   "date": "2025-12-05T12:05:59.000Z",
+   "topAll": 10
   },
   {
    "id": "3216865",
@@ -8900,19 +8825,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/8jfym/3210552_1/re/300x300/qt/60/3210552_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/pack-console-nintendo-switch-2-avec-mario-kart-world-via-23450eur-en-bon-dachat-pineuilh-33-3210552",
    "date": "2025-11-29T02:38:05.000Z",
-   "topAll": 17
-  },
-  {
-   "id": "3203001",
-   "title": "[Nouveaux clients] Forfait mobile Sosh 4G appels/SMS/MMS illimités + 90 Go DATA & 25 Go en EU/DOM (sans engagement - Réseau Orange)",
-   "temp": 10158,
-   "price": "7,99€",
-   "merchant": "Sosh",
-   "category": "Forfaits mobiles et internet",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Ywr7U/3203001_1/re/300x300/qt/60/3203001_1.jpg",
-   "link": "https://www.dealabs.com/bons-plans/forfait-mobile-sosh-90go-3203001",
-   "date": "2025-11-25T08:22:31.000Z",
-   "topAll": 28
+   "topAll": 19
   },
   {
    "id": "3154900",
@@ -8923,7 +8836,17 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/sPonh/3154900_1/re/300x300/qt/60/3154900_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/etudiant-google-gemini-ai-pro-gratuit-pendant-12-mois-3154900",
    "date": "2025-10-07T23:40:16.000Z",
-   "topAll": 8
+   "topAll": 7
+  },
+  {
+   "id": "2936918",
+   "title": "[MegaThread] Recap' des meilleures offres du Black Friday - Ex : Forfait mobile à 7,99€/mois, Jeux Vidéo gratuits, Airpods Max à 439,99€ ...",
+   "temp": 10220,
+   "category": "Forfaits mobiles et internet",
+   "image": "https://static-pepper.dealabs.com/threads/raw/zVuIt/2936918_1/re/300x300/qt/60/2936918_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/megathread-recap-des-meilleurs-offres-du-black-friday-ex-forfait-mobile-a-799eurmois-jeux-video-gratuits-sur-pc-produits-apple-2936918",
+   "date": "2024-11-29T13:57:23.000Z",
+   "topAll": 26
   },
   {
    "id": "2933927",
@@ -8935,7 +8858,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/GyiMa/2933927_1/re/300x300/qt/60/2933927_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/nouveaux-clients-forfait-mobile-sosh-appelssmsmms-illimites-130-go-data-4g-15-go-en-eudom-sans-engagement-2933927",
    "date": "2024-11-28T08:08:10.000Z",
-   "topAll": 5
+   "topAll": 4
   },
   {
    "id": "2660693",
@@ -8947,7 +8870,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/pXkCb/2660693_1/re/300x300/qt/60/2660693_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/adherents-fnac-console-sony-ps5-standard-40eur-sur-le-compte-fidelite-2660693",
    "date": "2023-11-16T17:07:13.000Z",
-   "topAll": 13
+   "topAll": 15
   },
   {
    "id": "2243117",
@@ -8959,7 +8882,18 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/default/2243117_4/re/300x300/qt/60/2243117_4.jpg",
    "link": "https://www.dealabs.com/bons-plans/abonnement-de-12-mois-au-playstation-plus-2243117",
    "date": "2021-11-17T09:58:10.000Z",
-   "topAll": 14
+   "topAll": 16
+  },
+  {
+   "id": "2226462",
+   "title": "[Sous Conditions] 5€ de réduction dès 15€ d'achat sur des produits vendus & expédiés par Amazon",
+   "temp": 9395,
+   "merchant": "Amazon",
+   "category": "High-Tech",
+   "image": "https://static-pepper.dealabs.com/threads/raw/default/2226462_1/re/300x300/qt/60/2226462_1.jpg",
+   "link": "https://www.dealabs.com/bons-plans/sous-conditions-5eur-de-reduction-des-15eur-dachat-sur-des-produits-vendus-expedies-par-amazon-2226462",
+   "date": "2021-10-26T16:39:18.000Z",
+   "topAll": 30
   },
   {
    "id": "2025926",
@@ -8971,7 +8905,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/default/2025926_1/re/300x300/qt/60/2025926_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/smartphone-61-apple-iphone-11-hd-retina-a13-4gb-64-go-divers-coloris-via-34450-eur-en-bon-dachat-bergerac-24-2025926",
    "date": "2020-11-29T17:51:10.000Z",
-   "topAll": 11
+   "topAll": 12
   },
   {
    "id": "1890594",
@@ -8993,7 +8927,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/default/1125342_3/re/300x300/qt/60/1125342_3.jpg",
    "link": "https://www.dealabs.com/bons-plans/nouveaux-clients-forfait-mobile-mensuel-free-mobile-appelssmsmms-illimites-100-go-en-4g-et-europe-25-go-en-3g-sans-engagement-pendant-un-an-1125342",
    "date": "2017-11-29T17:10:49.000Z",
-   "topAll": 15
+   "topAll": 17
   },
   {
    "id": "372979",
@@ -9004,7 +8938,7 @@
    "image": "https://static-pepper.dealabs.com/threads/raw/default/372979_1/re/300x300/qt/60/372979_1.jpg",
    "link": "https://www.dealabs.com/bons-plans/sous-conditions-forfait-mensuel-appelssmsmms-illimites-100-go-de-data-en-france-25-go-en-europeusadom-sans-engagement-pendant-un-an-372979",
    "date": "2017-06-22T17:04:08.000Z",
-   "topAll": 22
+   "topAll": 24
   }
  ]
 }
